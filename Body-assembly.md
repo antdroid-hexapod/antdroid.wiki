@@ -3,11 +3,12 @@
 ## 1. Bottom case
 
 **1.1. Separators and Arduino**
+
 Insert the two body separators in their respective holes. If you have to do to much pressure, file de top and the bottom of the pieces. Tight the six 2.5x6 screws. 
 
 ![Upper case](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Body%20assembly/01%20-%20bottom%20base%20%2B%20Arduino%20%2B%20%20body%20separator.jpg)
 
-**1.2.**
+**1.2. Protoshield**
 
 Join the protoshield with the Arduino. This step should be completed when you have finish the wiring of the protoshield. For more information go to [this link](https://github.com/pando85/antdroid/wiki/Arduino).
 
