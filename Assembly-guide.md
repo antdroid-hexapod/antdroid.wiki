@@ -2,7 +2,7 @@
 
 This section of the wiki is dedicated to the printing and assembling of the physicall parts of the hexapod. It is divided in three sub section and you can acces them from the links below. 
 
-##[1. Physical components](https://github.com/pando85/antdroid-hardware)
+##[1. Hardware components](https://github.com/pando85/antdroid-hardware)
 ###1.1. 3D printable parts
 ###1.2. Nuts and bolts
 ###1.3. Vitamins
