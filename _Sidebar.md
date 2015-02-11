@@ -1,5 +1,6 @@
 * [Home](https://github.com/pando85/antdroid/wiki/Home)
+* [About AntDroid](https://github.com/pando85/antdroid/wiki/About)
+* [Project & community](https://github.com/pando85/antdroid/wiki/Community)
 * [Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide)
 * [Setup guide](https://github.com/pando85/antdroid/wiki/Assembly-guide)
-* [Installing ROS Indigo](https://github.com/pando85/antdroid/wiki/Installing-ROS-Indigo)
-* [Installing Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)
+* [Technical documentation](https://github.com/pando85/antdroid/wiki/Technical)
