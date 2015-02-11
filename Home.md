@@ -2,6 +2,8 @@ Welcome to AntDroid, an open-source program to controll hexapod robots powered b
 
 This wiki is the main source of documentation for users and developers working with (or contributing to) the AntDroid project. If this is your first time hearing about AntDroid, we recommend starting with the AntDroid website (under construction).
 
+![AntDroid](https://github.com/pando85/antdroid-hardware/blob/master/render/assembly/isometric.jpg)
+
 #Quick navigation
 | About  AntDroid 	| Project &  Community 	| Assembly Guide 	| Setup Guide 	| Technical  documentation 	|
 |---------------------------------------------------------	|--------------------------------------------------------------------	|-----------------------------------------------------------------------	|------------------------------------------	|----------------------------------------------	|
