@@ -77,8 +77,8 @@
 ```    
     2.3.3 Special buttons
 ```    
-        (R2):       Action button. Has to be used with another button/stick.
-        (L2):       Balance button. Has to be used with another button/stick.
+        (R2):       Action button. Has to be used with button/stick.
+        (L2):       Balance button. Has to be used with button/stick.
 ```    
     2.3.4 Unused
 ```    
