@@ -5,7 +5,7 @@ This wiki is the main source of documentation for users and developers working w
 #Quick navigation
 | About  AntDroid 	| Project &  Community 	| Assembly Guide 	| Setup Guide 	| Technical  documentation 	|
 |---------------------------------------------------------	|--------------------------------------------------------------------	|-----------------------------------------------------------------------	|------------------------------------------	|----------------------------------------------	|
-|  	|  	|  	|  	|  	|
+|![help AntDroid](https://github.com/snowplow/snowplow/wiki/images/help.png) 	|![user AntDroid](https://github.com/snowplow/snowplow/wiki/images/users.png)        |![Assembly guide Antdroid](https://github.com/snowplow/snowplow/wiki/images/tools.png) 	|![Assembly guide Antdroid](https://github.com/snowplow/snowplow/wiki/images/tools.png)  	|![database AntDroid](https://github.com/snowplow/snowplow/wiki/images/database.png)  	|
 |  	|  	|[Assembly Guide](https://github.com/pando85/antdroid-hardware)  	|  	|  	|
 | Introducing Snowplow - why we built it and what it does 	| About the open-source project, our community and how to contribute 	| A step-by-step guide to assembly the 3D printed parts of the hexapod. 	| A step-by-step guide to running AntDroid 	| Detailed technical documentation on AntDroid 	|
 
