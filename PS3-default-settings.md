@@ -4,7 +4,8 @@
 ```
     (LS):   Left stick.
     (RS):   Right stick.
-        Modifier (<|>): Left / Right .
+        
+        Modifier (<|>):  Left / Right .
         Modifier (^|!^): Up /Down
      
     (AC): accelerometers.
@@ -36,14 +37,14 @@
 ###2.1 Sticks
 
 ```
-    (LS): Walk.
-    (RS): Balance (x, y axes).
+    (LS):              Walk.
+    (RS):              Balance (x, y axes).
     (R2) + (RS)(<|>):  Balance (z axe). 
 ```
 
 ###2.2 Accelerometers
 ```
-    (L2) + (AC): Balance movement (z). 
+    (L2) + (AC):       Balance movement (z). 
 ```
 
 
