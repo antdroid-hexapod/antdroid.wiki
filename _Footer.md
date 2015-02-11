@@ -1,2 +1,2 @@
-| [Servo assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly) | [Leg assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly) | [Full assembly]() |
-|---------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------|
+| [Servo assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly) | [Leg assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly) | [Body assembly](https://github.com/pando85/antdroid/wiki/Body-assembly) |
+|---------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|
