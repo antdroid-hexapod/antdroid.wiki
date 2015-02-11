@@ -48,3 +48,6 @@ To encrease the strength of the plastic axe you can tight a 2.5x10 screw in the 
 
 **3.2.**
 
+Join the femur separator with one M2.5x20 screw to the femur you assembled in the last step and put another femur in its place as seen below. Join the femur with the horn
+
+![Femur assembly Antdroid 2](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Leg%20assembly/06%20-%20tibia%20%2B%20coxa%20%2B%20femur2.jpg)
