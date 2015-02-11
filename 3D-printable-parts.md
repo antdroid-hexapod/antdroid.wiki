@@ -11,16 +11,16 @@ All the parts have been exported to ***stl format***, so you can easily print th
 ### Recommendations for printing
 | Part             | Layer Height | Infill | Support  | Number of Pieces | Plastic (g) | Material   |
 |------------------|--------------|--------|----------|------------------|-------------|------------|
-| Coxa             |      0.2     |   40%  |    Yes   |         6        |     189     |     PLA    |
-| Femur            |     0.25     |   40%  |    No    |         6        |      30     | PLA or ABS |
-| Femur simetria   |     0.25     |   40%  |    No    |         6        |      30     | PLA or ABS |
-| Separador        |      0.2     |   40%  |    No    |         6        |      9      |     PLA    |
-| Tibia            |      0.2     |   40%  |    Yes   |         6        |     342     |     PLA    |
-| Tapa servo       |      0.1     |   50%  |    Yes   |        18        |     128     | PLA or ABS |
-| Base inferior    |      0.2     |   25%  |    No    |         1        |     156     |     PLA    |
-| Base superior    |      0.2     |   25%  |    No    |         1        |     158     |     PLA    |
-| Separador cuerpo |      0.2     |   40%  |    No    |         2        |      19     |     ABS    |
-| Soporte camara   |      0.2     |   40%  |    No    |         1        |      20     |     ABS    |
-| Pie              |              |        |    Yes   |         6        |             |            |
+| [Coxa](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Coxa.stl)             |      0.2     |   40%  |    Yes   |         6        |     189     |     PLA    |
+| [Femur](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Femur.stl)            |     0.25     |   40%  |    No    |         6        |      30     | PLA or ABS |
+| [Femur simetria](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Femur%20simetria.stl)   |     0.25     |   40%  |    No    |         6        |      30     | PLA or ABS |
+| [Separador](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Separador.stl)        |      0.2     |   40%  |    No    |         6        |      9      |     PLA    |
+| [Tibia](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Tibia.stl)            |      0.2     |   40%  |    Yes   |         6        |     342     |     PLA    |
+| [Tapa servo](https://github.com/pando85/antdroid-hardware/blob/master/stl/996R/Tapa%20servo.stl)       |      0.1     |   50%  |    Yes   |        18        |     128     | PLA or ABS |
+| [Base inferior](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Base%20inferior.stl)    |      0.2     |   25%  |    No    |         1        |     156     |     PLA    |
+| [Base superior](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Base%20superior.stl)    |      0.2     |   25%  |    No    |         1        |     158     |     PLA    |
+| [Separador cuerpo](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Separador%20cuerpo.stl) |      0.2     |   40%  |    No    |         2        |      19     |     ABS    |
+| [Soporte camara](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Soporte%20camara.stl)   |      0.2     |   40%  |    No    |         1        |      20     |     ABS    |
+| [Pie](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Pie.stl)              |              |        |    Yes   |         6        |             |            |
 
 
