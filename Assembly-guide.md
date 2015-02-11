@@ -1,7 +1,16 @@
 #Assembly guide
-##1. 3D printing
 
-##2. Assembly
+This section of the wiki is dedicated to the printing and assembling of the physicall parts of the hexapod. It is divided in three sub section and you can acces them from the links below. 
 
-##3. Electronical parts
+##[1. Physical components](https://github.com/pando85/antdroid-hardware)
+###1.1. 3D printable parts
+###1.2. Nuts and bolts
+###1.3. Vitamins
+
+##[2. Assembly](https://github.com/pando85/antdroid-hardware/tree/master/assembly)
+
+##[3. Electronical parts]()
+###3.1. Arduino
+###3.2. Raspberry Pi
+###3.3. Accesories
 
