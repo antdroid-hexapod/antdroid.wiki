@@ -67,7 +67,7 @@
         (L2) + (<): Unused.
     
         (R3):       Go to default balance position.
-        (L3):       Change gait (ripple/tripod)
+        (L3):       Change gait: ripple/tripod.
 ```    
     2.3.2 Movements
 ```   
@@ -77,7 +77,7 @@
     2.3.3 Special buttons
 ```    
         (R2):       Action button. Has to be used with another button/stick.
-        (L2):       Balance action button. Has to be used with another button/stick.
+        (L2):       Balance button. Has to be used with another button/stick.
 ```    
     2.3.4 Unused
 ```    
