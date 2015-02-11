@@ -63,7 +63,7 @@
         (R2) + (<): Decrease step length.
      
         (L2) + (^): Increase the sensibility of the accelerometers.
-        (L2) + (!): Decrease the sensibility of the accelerometers.
+        (L2) + (!^):Decrease the sensibility of the accelerometers.
         (L2) + (>): Unused.
         (L2) + (<): Unused.
     
