@@ -11,12 +11,10 @@ If you start your hexapod without calibration process completed, hexapod will wr
 | Femur | 130º    | 50º   |
 | Tibia  | 90º    | 90º |
 
-And it will move servos to that position so you can see the error. The position of the servos depends on the position you put them when you assembled the hexapod. 
+And it will move servos to that position so you can see the error. The current default position of the servos depends on the position you put them when you assembled the hexapod so, we recommended you to have a screwdriver in the hand and some spare time in order to adjust their default positions as much as you can. The calibration via software is just a finer calibration and you should not change to much the proposed default position.
 
 ##2. Starting calibration
-To start a calibration just start Antdroid and it will go to default calibration position.
-
-After that you must change the angles that you desire sending a Calibrate message:
+To start a calibration just start Antdroid and it will go to default calibration position. After that, you must change the angles that you desire sending a Calibrate message:
 ```Args [Leg, member, angle]```
 
 |        | From | To  |
@@ -32,18 +30,18 @@ $ rostopic pub /Calibrate antdroid_msgs/Calibrate 0 2 90
 ```
 It will calibrate to 90 degree, tibia of leg 0.
 
-## Completed calibration
+###2.1. Completed calibration
 If your servors are all in your desired neutral position just send a Calibrate message with angle = 255:
 
 ```bash
 $ rostopic pub /Calibrate antdroid_msgs/Calibrate 0 2 255
 ```
 
-Your calibration will be successfully completed and now you will be able to run your hexapod.
+Your calibration will be successfully completed and now you will be able to run your hexapod. This step applies only if it is the first time you calibrate.
 
 ##3. Current Calibration
 
-To see your current calibration stored in EEPROM you must send a Calibrate message with angle = 254:
+To see your current calibration stored in EEPROM you must send a Calibrate message with ***angle = 254***. (The leg and member numbers could be wathever you want). 
 ```bash
 $ rostopic pub /Calibrate antdroid_msgs/Calibrate 3 1 254
 ```
@@ -51,7 +49,7 @@ And your calibration will be listed.
 
 ##4. Move servos while calibrating
 
-By default, when you start the ***calibration mode after the first calibration***, the hexapod will be in ***walk position***. That means that the angles are not the calibration ones. If you want to see the ***real angles***, you have to sen a ***Calibrate message with [angle = 253]***.
+By default, when you start the ***calibration mode after the first calibration***, the hexapod will be in ***walk position***. That means that the angles are not the calibration ones. If you want to see the ***real angles***, you will have to send a ***calibrate message with [angle = 253]***.
 
 ```bash
 $ rostopic pub /Calibrate antdroid_msgs/Calibrate 0 0 253
