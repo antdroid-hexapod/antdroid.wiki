@@ -42,12 +42,12 @@ Put one femur in its correct place as indicated below. Set in the horn and tight
 
 ![femur assembly Antdroid](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Leg%20assembly/05%20-%20tibia%20%2B%20coxa%20%2B%20femur1.jpg)
 
-**3.1.optional**
-
 To encrease the strength of the plastic axe you can tight a 2.5x10 screw in the hole it has. Use a Ø2.5 washer.
 
 **3.2.**
 
-Join the femur separator with one M2.5x20 screw to the femur you assembled in the last step and put another femur in its place as seen below. Join the femur with the horn
+Join the separator with one M2.5x20 screw to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
 
 ![Femur assembly Antdroid 2](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Leg%20assembly/06%20-%20tibia%20%2B%20coxa%20%2B%20femur2.jpg)
+
+Join the femur with the horn with two or four 2.5x6 screws and tight the screw of the horn to the servo's axe. Use another M2.5x20 screw to join the separator with the othe femur. To encrease the strength of the plastic axe, tight a 2.5x10 screw in the hole. Put a Ø2.5 washer.
