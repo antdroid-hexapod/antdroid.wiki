@@ -3,4 +3,4 @@
 * [Project & community](https://github.com/pando85/antdroid/wiki/Community)
 * [Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide)
 * [Setup guide](https://github.com/pando85/antdroid/wiki/Setup-guide)
-* [Technical documentation](https://github.com/pando85/antdroid/wiki/Technical)
+* [Technical documentation](https://github.com/pando85/antdroid/wiki/Technical-documentation)
