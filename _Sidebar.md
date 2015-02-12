@@ -1,4 +1,3 @@
-<h2>Menu</h2>
 <ul id="expList">
     <li>
     	<h3><a href="https://github.com/pando85/antdroid/wiki/Home">Home</a></h3>
