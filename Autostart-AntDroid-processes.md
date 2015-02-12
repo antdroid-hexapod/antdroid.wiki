@@ -44,3 +44,6 @@ After that you will need to change user principal group to serial privileges gro
 $ sudo usermod -g dialout pi
 ```
 **Note:**That's because robot_upstart launch roslaunch with setuidgid command before.
+
+|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|
+|-----|
