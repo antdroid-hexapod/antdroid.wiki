@@ -46,3 +46,6 @@ $ ./ps3_remote_control.sh
 ```
 
 Connect you ps3 controller to your PC and have fun!
+
+| [1. Keyboard script](https://github.com/pando85/antdroid/wiki/Keyboard-script) | [3. Camera script](https://github.com/pando85/antdroid/wiki/Camera-script) |
+|----------|----------|
