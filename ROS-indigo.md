@@ -102,4 +102,6 @@ $ source /opt/ros/indigo/setup.bash
 * http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi
 
 See also
+
 |[1. Raspbian OS](https://github.com/pando85/antdroid/wiki/Raspbian-OS)|[3. Arduino IDE](https://github.com/pando85/antdroid/wiki/Arduino-ID)|
+|-----------|-----------|
