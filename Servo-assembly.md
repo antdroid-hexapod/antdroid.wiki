@@ -1,5 +1,7 @@
 #Servo assembly
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly) > [Servo assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly)
+
 In order to increase the stability of the structure, we are going to modify our MG 996 servos adding them a new top case. The first thing you have to do is to remove the old top case. 
 
 1. Remove the four long screws of the servo. You should be able to remove smoothly the upper case. We are not going to use the old top case so you can keep it or you can trow it to the garbage.
