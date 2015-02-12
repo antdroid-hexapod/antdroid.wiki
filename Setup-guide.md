@@ -16,3 +16,8 @@
 
 ##4. Raspberry camera
 ###4.1. [Install raspicam mode](https://github.com/pando85/antdroid/wiki/Raspicam-node)
+
+##5. Remote control scripts
+###5.1. [Keyboard](https://github.com/pando85/antdroid/wiki/Keyboard-script)
+###5.2. [PS3 controller](https://github.com/pando85/antdroid/wiki/PS3-script)
+###5.3. [Camera](https://github.com/pando85/antdroid/wiki/Camera-script)
