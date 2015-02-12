@@ -1,5 +1,5 @@
 #Starting with ROS
-## Create catkin_ws
+##1. Create catkin_ws
 To create catkin workspace:
 ```bash
 $ mkdir -p ~/catkin_ws/src
@@ -18,34 +18,34 @@ Then you must add this line to your .bashrc:
 $ echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc
 ```
 
-## Compiling antdroid packages
+##2. Compiling antdroid packages
 
-### Dependencies needed
+###2.1. Dependencies needed
 **Rosserial**: rosserial, rosserial_arduino, rosserial_msgs.
 ```bash
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/ros-drivers/rosserial.git
 ```
 
-### Antdroid package
+###2.2. Antdroid package
 To install android package:
 ```bash
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/pando85/antdroid.git 
 ```
-### Compiling
+###2.3. Compiling
 To compile all, just do:
 ```bash
 $ cd ~/catkin_ws
 $ catkin_make
 ```
 
-### Uploading firmware to arduino
+###2.4. Uploading firmware to arduino
 ```bash
 $ catkin_make antdroid_antfirm_firmware_antfirm-upload
 ```
 
-## Executing
+##3. Executing
 
 ```bash
 $ roscore
@@ -56,7 +56,7 @@ To inicialice Arduino open a new session and execute:
 $ rosrun rosserial_python serial_node.py /dev/ttyACM0
 ```
 
-## Upgrading
+##4. Upgrading
 If updates are available you can check it with:
 ```bash
 $ cd ~/catkin_ws/src/antdroid
@@ -73,6 +73,6 @@ $ catkin_make antdroid_antfirm_firmware_antfirm-upload
 ```bash
 $ rm -rf ~/catkin_ws/build/antdroid/antdroid_antfirm
 ```
-##References
+##5. References
 
 * http://wiki.ros.org/catkin/Tutorials/create_a_workspace
