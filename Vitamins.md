@@ -35,3 +35,6 @@ The Raspberry Pi B has only two USB ports. One of them is going to be used by th
   2. Wifi
 
 If you want to use them at the same time you will have to buy a USB hub with external power supply because the RPi can not power several devices with a high power consumption.
+
+|[3D printable parts](https://github.com/pando85/antdroid/wiki/3D-print)|[Nuts and bolts](https://github.com/pando85/antdroid/wiki/Nuts-and-bolts)|
+|--------------|-----------|
