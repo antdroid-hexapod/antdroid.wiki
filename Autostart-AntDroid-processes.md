@@ -34,8 +34,8 @@ $ rosrun robot_upstart install antdroid_bringup/launch --interface wlan0
 
 Camera permissions
 ```bash
-    $ sudo su
-    $ echo 'SUBSYSTEM=="vchiq",GROUP="dialout",MODE="0660"' > /etc/udev/rules.d/10-vchiq-permissions.rules
+$ sudo su
+$ echo 'SUBSYSTEM=="vchiq",GROUP="dialout",MODE="0660"' > /etc/udev/rules.d/10-vchiq-permissions.rules
 $ exit
 ```
 
