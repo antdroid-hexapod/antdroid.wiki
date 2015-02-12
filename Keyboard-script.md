@@ -8,7 +8,8 @@ $ mkdir -p ~/your/path/Scripts
 ```
 
 Copy the code below in a new empty file and add .sh extension to it
-Create file
+
+New file
 ```bash
 $ gedit keyboard_remote_control.sh
 ```
