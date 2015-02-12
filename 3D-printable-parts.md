@@ -24,3 +24,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
 | [Pie](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Pie.stl)              |              |        |    Yes   |         6        |             |            |
 
 
+See also
+
+|[Nuts and bolts](https://github.com/pando85/antdroid/wiki/Nuts-and-bolts)|[Vitamins](https://github.com/pando85/antdroid/wiki/Vitamins)|
+|--------------|-----------|
