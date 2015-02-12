@@ -14,6 +14,7 @@ In order to increase the stability of the structure, we are going to modify our 
 
 If you are going to do this step with all the servos at the same time, you should now that is better to only mount six horns. We are going to set in the rest of them while assembling the leg.
 
+-----------------------
 See also
 
 | [2. Leg assembly](https://github.com/pando85/antdroid/wiki/Leg-assembly) | [3. Body assembly](https://github.com/pando85/antdroid/wiki/Body-assembly) |
