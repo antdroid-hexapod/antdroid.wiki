@@ -1,1 +1,38 @@
 #Keyboard script
+
+##1. Writing the script
+Create a new folder to hold the scripts together.
+
+```bash
+$ mkdir -p ~/your/path/Scripts
+```
+
+Copy the code below in a new empty file and add .sh extension to it
+```bash
+#!/bin/bash
+export ROS_MASTER_URI=http://192.168.x.xxx:11311
+export ROS_IP=`hostname -I`
+
+rosrun antdroid_teleop antdroid_teleop_key 
+```
+
+You have to change the 192.168.x.xxx IP for the static IP you asigned to your Raspberry Pi.
+
+```bash
+`hostname -I` for Debian and derivated.
+`hostname -i` for Arch.
+```
+
+##2. Execute
+Add execution privileges to the file
+```bash
+$ chmod 777 myFile.sh
+```
+
+And execute the script
+
+```bash
+$ ./myFile.sh
+```
+
+Now you should see a window with the keys you can press to controll your hexapod.
