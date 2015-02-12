@@ -8,6 +8,13 @@ $ mkdir -p ~/your/path/Scripts
 ```
 
 Copy the code below in a new empty file and add .sh extension to it
+Create file
+```bash
+$ gedit keyboard_remote_control.sh
+```
+
+Code:
+
 ```bash
 #!/bin/bash
 export ROS_MASTER_URI=http://192.168.x.xxx:11311
@@ -26,13 +33,18 @@ You have to change the 192.168.x.xxx IP for the static IP you asigned to your Ra
 ##2. Execute
 Add execution privileges to the file
 ```bash
-$ chmod 777 myFile.sh
+$ chmod 777 keyboard_remote_control.sh
 ```
 
 And execute the script
 
 ```bash
-$ ./myFile.sh
+$ ./keyboard_remote_control.sh
 ```
 
-Now you should see a window with the keys you can press to controll your hexapod.
+Now you should see a window with the keys you can press to controll your hexapod. Enjoy!
+
+See also:
+
+|[2. PS3 script](https://github.com/pando85/antdroid/wiki/PS3-script) |[3. Camera script](https://github.com/pando85/antdroid/wiki/Camera-script) |
+|--|--|
