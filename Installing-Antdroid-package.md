@@ -79,5 +79,5 @@ $ rm -rf ~/catkin_ws/build/antdroid/antdroid_antfirm
 
 See also:
 
-|[Robor upstart](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)|
+|[2. Robor upstart](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)|
 |-----|
