@@ -1,6 +1,6 @@
 #3D printable parts
 
-[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [3D printable parts](https://github.com/pando85/antdroid/wiki/3D-printable-parts)
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Hardware components](https://github.com/pando85/antdroid/wiki/Assembly-guide#1-hardware-components) > [3D printable parts](https://github.com/pando85/antdroid/wiki/3D-printable-parts)
 
 The parts have been ***designed in CATIA  V5r21*** with a ***full parametric design***, witch allows you to easily ***resize and adapt*** the model to your own servos or hardware requirements.
 
