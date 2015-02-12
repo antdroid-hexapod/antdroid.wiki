@@ -1,4 +1,4 @@
-#Arduino ID
+#Arduino IDE
 
 ##1. Installing Arduino-1.0.5
 ```bash
