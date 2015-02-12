@@ -1,5 +1,7 @@
 #Body assembly
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly) > [Body assembly](https://github.com/pando85/antdroid/wiki/Body-assembly)
+
 ## 1. Bottom case
 
 **1.1. Separators and Arduino**
