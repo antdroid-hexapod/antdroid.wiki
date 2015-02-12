@@ -38,7 +38,7 @@ Hold the foot in position and tight the M3x16 screw throw the hollow. The foot h
 
 ## 3. Full assembly
 
-**3.1.**
+**3.1. Femur**
 
 Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) 2.5x6 screws in the horn to join the femur with the horn.
 
@@ -46,7 +46,7 @@ Put one femur in its correct place as indicated below. Set in the horn and tight
 
 To encrease the strength of the plastic axe you can tight a 2.5x10 screw in the hole it has. Use a Ø2.5 washer.
 
-**3.2.**
+**3.2. Femur ans separator**
 
 Join the separator with one M2.5x20 screw to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
 
