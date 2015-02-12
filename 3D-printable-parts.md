@@ -26,5 +26,5 @@ All the parts have been exported to ***stl format***, so you can easily print th
 
 See also
 
-|[Nuts and bolts](https://github.com/pando85/antdroid/wiki/Nuts-and-bolts)|[Vitamins](https://github.com/pando85/antdroid/wiki/Vitamins)|
+|[2. Nuts and bolts](https://github.com/pando85/antdroid/wiki/Nuts-and-bolts)|[3. Vitamins](https://github.com/pando85/antdroid/wiki/Vitamins)|
 |--------------|-----------|
