@@ -1,5 +1,7 @@
 #Vitamins
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Hardware components](https://github.com/pando85/antdroid/wiki/Assembly-guide#1-hardware-components) > [Vitamins](https://github.com/pando85/antdroid/wiki/Vitamins)
+
 | Component                    	| Number 	|
 |------------------------------	|--------	|
 | Towerpro MG996R 10kg Servo   	|   18   	|
