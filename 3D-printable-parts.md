@@ -1,5 +1,7 @@
 #3D printable parts
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [3D printable parts](https://github.com/pando85/antdroid/wiki/3D-printable-parts)
+
 The parts have been ***designed in CATIA  V5r21*** with a ***full parametric design***, witch allows you to easily ***resize and adapt*** the model to your own servos or hardware requirements.
 
 Unfortunately, CATIA is not a free opensource program, so if you want to modify it, you will need a license. We would like to port it to a free software solution but, at the moment, it is not posible.
