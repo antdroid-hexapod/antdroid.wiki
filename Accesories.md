@@ -1,6 +1,6 @@
 #Accesories
 
-[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Electronical parts](https://github.com/pando85/antdroid/wiki/Assembly-guide#3-electronical-parts) > [Accesories](https://github.com/pando85/antdroid/wiki/Accesories)
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Electronical parts](https://github.com/pando85/antdroid/wiki/Assembly-guide#3-electronical-parts) > [Accesories and wiring](https://github.com/pando85/antdroid/wiki/Accesories)
 
 See also:
 
