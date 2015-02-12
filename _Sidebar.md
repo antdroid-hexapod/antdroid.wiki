@@ -30,10 +30,3 @@
     	<h3><a href="https://github.com/pando85/antdroid/wiki/Technical-documentation">Documentation</a></h3>
     </li>
 </ul>
-
-* [Home](https://github.com/pando85/antdroid/wiki/Home)
-* [AntDroid](https://github.com/pando85/antdroid/wiki/About)
-* [Community](https://github.com/pando85/antdroid/wiki/Community)
-* [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide)
-* [Setup](https://github.com/pando85/antdroid/wiki/Setup-guide)
-* [Documentation](https://github.com/pando85/antdroid/wiki/Technical-documentation)
