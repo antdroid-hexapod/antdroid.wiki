@@ -3,5 +3,5 @@
 
 See also:
 
-| [Arduino](https://github.com/pando85/antdroid/wiki/Arduino) | [Accesories](https://github.com/pando85/antdroid/wiki/Accesories) |
+| [1. Arduino](https://github.com/pando85/antdroid/wiki/Arduino) | [3. Accesories](https://github.com/pando85/antdroid/wiki/Accesories) |
 |-------|-----|
