@@ -54,7 +54,7 @@ Join the separator with one M2.5x20 screw to the femur you assembled in the last
 
 Join the femur with the horn with two or four 2.5x6 screws and tight the screw of the horn to the servo's axe. Use another M2.5x20 screw to join the separator with the othe femur. To encrease the strength of the plastic axe, tight a 2.5x10 screw in the hole. Put a Ø2.5 washer.
 
-
+-----------------------
 See also
 
 | [1. Servo assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly) | [3. Body assembly](https://github.com/pando85/antdroid/wiki/Body-assembly) |
