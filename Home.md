@@ -5,11 +5,6 @@ This wiki is the main source of documentation for users and developers working w
 ![AntDroid](https://github.com/pando85/antdroid-hardware/blob/master/render/assembly/isometric.jpg)
 
 #Quick navigation
-| [AntDroid](https://github.com/pando85/antdroid/wiki/About) 	| [Community](https://github.com/pando85/antdroid/wiki/Community) 	| [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide) 	| [Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) 	| [Documentation](https://github.com/pando85/antdroid/wiki/Technical-documentation) 	|
-|---------------------------------------------------------	|--------------------------------------------------------------------	|-----------------------------------------------------------------------	|------------------------------------------	|----------------------------------------------	|
-|![help AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/icons/bulb19.png) 	|![user AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/icons/profile29.png)        |![Assembly guide Antdroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/icons/screwdriver26.png) 	|![Install guide Antdroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/icons/notebook79.png)  	|![database AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/icons/setting5.png)  	|
-| AntDroid - why we built it and what it does 	| About the project, our community and how to contribute 	| A step-by-step guide to assembly hardware of the hexapod. 	| A step-by-step guide to install AntDroid 	| Detailed technical documentation on AntDroid 	|
-
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -18,11 +13,11 @@ This wiki is the main source of documentation for users and developers working w
 </style>
 <table class="tg">
   <tr>
-    <th class="tg-031e">AntDroid</th>
-    <th class="tg-031e">Community</th>
-    <th class="tg-031e">Assembly</th>
-    <th class="tg-031e">Sertup</th>
-    <th class="tg-031e">Documentation</th>
+    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/About">AntDroid</a></th>
+    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Community">Community</a></th>
+    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide">Assembly</a></th>
+    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Setup-guide">Sertup</a></th>
+    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Technical-documentation">Documentation</th>
   </tr>
   <tr>
     <td class="tg-031e"><img border="0" alt="About AntDroid" src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/icons/bulb19.png" width="74 height="74"></td>
