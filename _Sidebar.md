@@ -1,3 +1,32 @@
+#navi {
+    list-style-type:none;
+}
+
+#navi li{
+    margin:2px;
+    padding:2px;
+    border:1px solid#CCCCCC;
+}
+
+#navi li a{
+	display:block;
+	width:100px;
+	padding:4px 0;
+	text-decoration:none;
+	text-align:left;
+	font-size:12px;
+	color:#FFFFFF;
+	background-color:#000000;
+	border-left:10px solid #666666;
+}
+
+#navi li a:hover {
+	color:#99CC00;
+	background-color:#003366;
+	border-left-color:#99CC00;
+}
+
+
 <ul id="navi">
     <li>
     	<a href="https://github.com/pando85/antdroid/wiki/Home">Home</a>
