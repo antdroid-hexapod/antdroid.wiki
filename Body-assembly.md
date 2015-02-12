@@ -37,7 +37,7 @@ Assembly the bottom case to the body. Insert the plastic axes in the holes that 
 
 ![full assembly](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Body%20assembly/06%20-%20full%20aseembly%20-%20bottom%20view.jpg)
 
-
+-----------------------
 See also
 
 | [1. Servo assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly) | [2. Leg assembly](https://github.com/pando85/antdroid/wiki/Leg-assembly) |
