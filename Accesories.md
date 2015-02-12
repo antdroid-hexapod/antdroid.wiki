@@ -2,5 +2,5 @@
 
 See also:
 
-| [1. Arduino](https://github.com/pando85/antdroid/wiki/Arduino) | [2. Raspberry Pi](https://github.com/pando85/antdroid/wiki/Raspber) |
+| [1. Arduino](https://github.com/pando85/antdroid/wiki/Arduino) | [2. Raspberry Pi](https://github.com/pando85/antdroid/wiki/Raspberry-Pi) |
 |-------|-----|
