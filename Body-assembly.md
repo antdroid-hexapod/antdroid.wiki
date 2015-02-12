@@ -23,9 +23,13 @@ Tight the two 2.5x6 screws. The Raspberry Pi's USB should be facing the same sid
 
 ##3. Legs
 
+**3.1. Legs**
+
 Join one leg with the upper body setting the horn of the servo in the groove that the case has for it. Tight two 2.5x6 screws for each leg you attach.
 
 ![Legs assembly](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Body%20assembly/04%20-%20top%20base%20%2B%20legs.jpg)
+
+**3.2. Bottom case**
 
 Assembly the bottom case to the body. Insert the plastic axes in the holes that the case has for them. As we mention before, tight one 2.5x10 screw in the hole of the axe to increase its resistance. Use a 2.5 washer.
 
