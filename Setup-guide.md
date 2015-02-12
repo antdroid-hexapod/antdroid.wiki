@@ -12,6 +12,7 @@
 
 ##3. PS3 controller
 ### 3.1. [Installing drivers](https://github.com/pando85/antdroid/wiki/PS3-drivers)
+### 3.2. [Bluetooth](https://github.com/pando85/antdroid/wiki/Bluetooth-settings)
 ### 3.2. [Default settings](https://github.com/pando85/antdroid/wiki/PS3-default-settings) 
 
 ##4. Raspberry camera
