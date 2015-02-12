@@ -91,3 +91,8 @@ $ sudo modprobe bcm2708_wdog
 $ sudo su
 $ echo 'bcm2708_wdog' >> /etc/modules
 ```
+
+See also
+
+|[2. ROS indigo](https://github.com/pando85/antdroid/wiki/ROS-indigo)|[3. Arduino IDE](https://github.com/pando85/antdroid/wiki/Arduino-ID)|
+|----|-----|
