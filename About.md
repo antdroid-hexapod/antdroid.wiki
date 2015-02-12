@@ -32,12 +32,14 @@ It is also powered by [ROS](http://www.ros.org/), a flexible framework for writi
 
 The complete list of documents of the repositorie:
 
-1. antdroid_antfirm: a fully functional free open-source firmware to control the Arduino MEGA microcontroller using either the serial port or the ROS system. The firmware has been programmed to control the six-ledge robot using an inverse kinematics algorithm programmed in C++ language.
-2. antdroid_bringup:
-3. antdroid_cam_control:
-4. antdroid_control_interpreter:
-5. antdroid_msgs:
-6. antdroid_teleop:
+1. **antdroid_antfirm**: A fully functional free open-source firmware to control the Arduino MEGA microcontroller using either the serial port or the ROS system. The firmware has been programmed to control the six-ledge robot using an inverse kinematics algorithm programmed in C++ language.
+
+1. **antdroid_bringup**: 
+
+1. **antdroid_cam_control**: 
+1. **antdroid_control_interpreter**: 
+1. **antdroid_msgs**: A ROS package with a bunch of different prototipes of messages.
+1. **antdroid_teleop**: 
 
 ##4. More information
 
