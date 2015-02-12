@@ -1,16 +1,16 @@
 <h2>Menu</h2>
 <ul>
     <li>
-    	<h3>Home</h3>
+    	<h3><a href="https://github.com/pando85/antdroid/wiki/Home">Home</a></h3>
     </li>
     <li>
-    	<h3>AntDroid</h3>
+    	<h3><a href="https://github.com/pando85/antdroid/wiki/About">AntDroid</a></h3>
     </li>
     <li>
-    	<h3>Community</h3>
+    	<h3><a href="https://github.com/pando85/antdroid/wiki/Community">Community</a></h3>
     </li>
     <li>
-    	<h3>Assembly guide</h3>
+    	<h3><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide">Assembly guide</a></h3>
     	<ul>
     		<li>Hardware components</li>
     		<li>Assembly</li>
@@ -18,7 +18,7 @@
     	</ul>
     </li>
     <li>
-    	<h3>Setup</h3>
+    	<h3><a href="https://github.com/pando85/antdroid/wiki/Setup-guide">Setup</a></h3>
     	<ul>
     		<li>Raspbian OS</li>
     		<li>AntDroid package</li>
@@ -27,10 +27,9 @@
     	</ul>
     </li>
     <li>
-    	<h3>Documentation</h3>
+    	<h3><a href="https://github.com/pando85/antdroid/wiki/Technical-documentation">Documentation</a></h3>
     </li>
 </ul>
-
 
 * [Home](https://github.com/pando85/antdroid/wiki/Home)
 * [AntDroid](https://github.com/pando85/antdroid/wiki/About)
