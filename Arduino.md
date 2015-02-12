@@ -1,5 +1,6 @@
 #Arduino
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Electronical parts](https://github.com/pando85/antdroid/wiki/Assembly-guide#3-electronical-parts) > [Arduino protoshield](https://github.com/pando85/antdroid/wiki/Arduino)
 ##1. Pin strips
 
 ##2. Power supply headers
