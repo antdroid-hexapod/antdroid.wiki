@@ -1,5 +1,7 @@
 #Leg assembly
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly) > [Leg assembly](https://github.com/pando85/antdroid/wiki/Leg-assembly)
+
 ##1. Coxa
 
 **1.1. Servo coxa**
