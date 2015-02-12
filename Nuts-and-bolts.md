@@ -1,5 +1,6 @@
 #Nuts and bolts
 
+[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Hardware components](https://github.com/pando85/antdroid/wiki/Assembly-guide#1-hardware-components) > [Nuts and bolts](https://github.com/pando85/antdroid/wiki/Nuts-and-bolts)
 | Nuts and bolts            	| Number 	|
 |---------------------------	|--------	|
 | Countersink screw M2.5x20 	|   13   	|
