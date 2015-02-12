@@ -9,7 +9,8 @@ $ cd ~/your/path/Scripts
 ```
 
 Copy the code below in a new empty file and add .sh extension to it
-Create file
+
+New file:
 ```bash
 $ gedit ps3_remote_control.sh
 ```
