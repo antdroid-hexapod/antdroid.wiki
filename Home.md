@@ -1,4 +1,4 @@
-Welcome to AntDroid, an open-source program to controll hexapod robots powered by [ROS](http://www.ros.org/), [Raspberry Pi](http://www.raspberrypi.org/) and [Arduino](http://www.arduino.cc/).
+Welcome to AntDroid, an open-source hexapod robot powered by [ROS](http://www.ros.org/), [Raspberry Pi](http://www.raspberrypi.org/) and [Arduino](http://www.arduino.cc/).
 
 This wiki is the main source of documentation for users and developers working with (or contributing to) the AntDroid project. If this is your first time hearing about AntDroid, we recommend starting with the AntDroid website (under construction).
 
