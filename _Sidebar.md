@@ -4,9 +4,21 @@
     </li>
     <li>
     	<a href="https://github.com/pando85/antdroid/wiki/About">AntDroid</a>
+        <ul>
+            <li><a href=""></a>Why AntDroid?</li>
+            <li><a href=""></a>What does it do?</li>
+            <li><a href=""></a>Repositories</li>
+            <li><a href=""></a>More information</li>
+            <li><a href=""></a>Additional support / resources</li>
+        </ul>
     </li>
     <li>
     	<a href="https://github.com/pando85/antdroid/wiki/Community">Community</a>
+        <ul>
+            <li><a href=""></a>Our community</li>
+            <li><a href=""></a>Contributing</li>
+            <li><a href=""></a>Legal</li>
+        </ul>
     </li>
     <li>
     	<a href="https://github.com/pando85/antdroid/wiki/Assembly-guide">Assembly guide</a>
