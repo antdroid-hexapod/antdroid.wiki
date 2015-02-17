@@ -14,63 +14,63 @@
     <th class="tg-031e">Number</th>
   </tr>
   <tr>
-    <td class="tg-031e">Towerpro MG996R 10kg Servo</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">Towerpro MG996R 12kg Servo</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/towerpro.JPG" alt="Towerpro MG996R 12kg Servo"  height="75"></a></td>
     <td class="tg-031e">18</td>
   </tr>
   <tr>
     <td class="tg-031e">Lipo Battery (2S or above)</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/lipo.jpg" alt="Lipo Battery"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">XT60 Connector (Male)</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/conector-xt60.jpg" alt="XT60 Connector"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">YEP 20A SBEC</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/SBEC-5.png" alt="YEP 20A SBEC"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">Arduino Mega 2560 r3</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/Arduino-meg-iso.jpg" alt="Arduino Mega 2560 r3"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">Arduino Mega Proto Shield R3</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/prot-arduino-mega-v3.jpg" alt="Arduino Mega Proto Shield R3"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">Male Pin Strip 0.1''</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/entrada-triterminal.JPG" alt="Male Pin Strip 0.1"  height="75"></a></td>
     <td class="tg-031e">60</td>
   </tr>
   <tr>
     <td class="tg-031e">DC 7V-24V To DC 5V 3A USB</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/convertidor-USB-3.png" alt="DC 7V-24V To DC 5V 3A USB"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">Raspberry Pi Model B</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/raspiB.jpg" alt="Raspberry Pi Model B"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">8GB SD Card</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/8GBSD.jpg" alt="8GB SD Card"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">USB Wifi</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/wifi-dongle.jpg" alt="USB Wifi"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">Raspberry Pi Camera Board</td>
-    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/raspberry-camara-2.jpg" alt="Camera Board"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
 </table>
