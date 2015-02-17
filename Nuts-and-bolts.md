@@ -2,14 +2,16 @@
 
 [Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Hardware components](https://github.com/pando85/antdroid/wiki/Assembly-guide#1-hardware-components) > [Nuts and bolts](https://github.com/pando85/antdroid/wiki/Nuts-and-bolts)
 
-| Nuts and bolts            | Used in 	    	| Number 	|
-|---------------------------|--------	    	|--------	|
-| Countersink screw M2.5x20 | Separador femur 	|   12   	|
-| Countersink screw M3x16   |		 	|    6   	|
-| Screw M3x20               | Servomotores	|   74   	|
-| Nut M3                    | Pie		|    6   	|
-| Washer M3                 | Eje de tapa 	|   18   	|
-| Countersink screw 2.2x6.5 | 			|   72   	|
+| Nuts and bolts            | Used in 	    	        | Number 	|
+|---------------------------|------------------------  	|---------------|
+| Countersink screw M2.5x20 | Separador femur   	|   12   	|
+| Screw M3x20               | Servomotores      	|   72   	|
+| Screw M3x16               | Pie       		|   6   	|
+| Screw 2.2x6.5 	    | Horn / Arduino / RPi	|   80   	|
+| Screw 2.2x10		    | Eje de tapa		|   18   	|
+| Nut M3                    | Pie			|   6   	|
+| Washer M3                 | Eje de tapa 		|   18   	|
+
 
 -----------------------
 See also
