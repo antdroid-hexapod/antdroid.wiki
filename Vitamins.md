@@ -80,12 +80,34 @@
 
 Optional
 
-| Component                    	| Number 	|
-|------------------------------	|--------	|
-| LiPo low voltage alarm        |    1   	|
-| PS3 Dualshock controller      |    1   	|
-| USB Bluetooth                 |    1   	|
-| USB hub external power supply |    1   	|
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">Component</th>
+    <th class="tg-031e">Picture</th>
+    <th class="tg-031e">Number</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">LiPo low voltage alarm</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/batt-monitor-3S.jpg" alt="LiPo low voltage alarm" height="75"></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">PS3 Dualshock controller</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/ps3stock.png" alt="PS3 Dualshock controller" height="75"></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">USB Bluetooth</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/bluetooth.jpg" alt="USB Bluetooth" height="75"></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">USB hub external power supply</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/4-port-usb-hub-square.jpg" alt="USB hub external power supply" height="75"></td>
+    <td class="tg-031e">1</td>
+  </tr>
+</table>
 
 ***WARN***: The SBEC doesn't alert of a low battery charge. It is highly recommendable to add a voltage alarm to the LiPo battery in order to not damage it.
 
