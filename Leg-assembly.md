@@ -46,7 +46,7 @@ Put one femur in its correct place as indicated below. Set in the horn and tight
 
 To encrease the strength of the plastic axe you can tight a 2.5x10 screw in the hole it has. Use a Ø2.5 washer.
 
-**3.2. Femur ans separator**
+**3.2. Femur and separator**
 
 Join the separator with one M2.5x20 screw to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
 
