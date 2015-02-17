@@ -23,7 +23,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
 | [Base superior](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Base%20superior.stl)    |      0.2     |   25%  |    No    |         1        |     158     |     PLA    |
 | [Separador cuerpo](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Separador%20cuerpo.stl) |      0.2     |   40%  |    No    |         2        |      19     |     ABS    |
 | [Soporte camara](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Soporte%20camara.stl)   |      0.2     |   40%  |    No    |         1        |      20     |     ABS    |
-| [Pie](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Pie.stl)              |              |        |    Yes   |         6        |             |            |
+| [Pie](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Pie.stl)              |  0.1            | 50%       |    Yes   |         6        |             |  PLA or ABS         |
 
 
 -----------------------
