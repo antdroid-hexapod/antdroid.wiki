@@ -68,11 +68,6 @@
     <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/wifi-dongle.jpg" alt="USB Wifi"  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
-  <tr>
-    <td class="tg-031e">Raspberry Pi Camera Board</td>
-    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/raspberry-camara-2.jpg" alt="Camera Board"  height="75"></a></td>
-    <td class="tg-031e">1</td>
-  </tr>
 </table>
 
 ***WARN***: To date, Raspberry Pi(RPi) B+ and RPi 2 have been released. Due to design specifications, the ***AntDroid frame can ONLY hold RPi B (NOT model B+)***. This is due to the place of the holes that the RPi board have. In fact, RPi B+ and RPi 2 have more holes (4 instead 2). In future upgrades we are going to fix this problem releasing a base to hold the new RPi. Meanwhile, ***RPi B+ and RPi 2 are not supported***.
@@ -86,6 +81,11 @@ Optional
     <th class="tg-031e">Component</th>
     <th class="tg-031e">Picture</th>
     <th class="tg-031e">Number</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">Raspberry Pi Camera Board</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/raspberry-camara-2.jpg" alt="Camera Board"  height="75"></a></td>
+    <td class="tg-031e">1</td>
   </tr>
   <tr>
     <td class="tg-031e">LiPo low voltage alarm</td>
