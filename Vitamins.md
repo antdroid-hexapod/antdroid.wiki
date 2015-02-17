@@ -2,20 +2,78 @@
 
 [Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Hardware components](https://github.com/pando85/antdroid/wiki/Assembly-guide#1-hardware-components) > [Vitamins](https://github.com/pando85/antdroid/wiki/Vitamins)
 
-| Component                    	| Number 	|
-|------------------------------	|--------	|
-| Towerpro MG996R 10kg Servo   	|   18   	|
-| Lipo Battery (2S or above)   	|    1   	|
-| XT60 Connector (Male)        	|    1   	|
-| YEP 20A SBEC                 	|    1   	|
-| Arduino Mega 2560 r3         	|    1   	|
-| Arduino Mega Proto Shield R3 	|    1   	|
-| Male Pin Strip 0.1''         	|   60   	|
-| DC 7V-24V To DC 5V 3A USB    	|    1   	|
-| Raspberry Pi Model B        	|    1   	|
-| 8GB SD Card                  	|    1   	|
-| USB Wifi                     	|    1   	|
-| Raspberry Pi Camera Board    	|    1   	|
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;margin:0px auto;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">Component</th>
+    <th class="tg-031e">Picture</th>
+    <th class="tg-031e">Number</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">Towerpro MG996R 10kg Servo</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">18</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Lipo Battery (2S or above)</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">XT60 Connector (Male)</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">YEP 20A SBEC</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Arduino Mega 2560 r3</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Arduino Mega Proto Shield R3</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Male Pin Strip 0.1''</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">60</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">DC 7V-24V To DC 5V 3A USB</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Raspberry Pi Model B</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">8GB SD Card</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">USB Wifi</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Raspberry Pi Camera Board</td>
+    <td class="tg-031e"><a href="" width="50" height="50"></a></td>
+    <td class="tg-031e">1</td>
+  </tr>
+</table>
 
 ***WARN***: To date, Raspberry Pi(RPi) B+ and RPi 2 have been released. Due to design specifications, the ***AntDroid frame can ONLY hold RPi B (NOT model B+)***. This is due to the place of the holes that the RPi board have. In fact, RPi B+ and RPi 2 have more holes (4 instead 2). In future upgrades we are going to fix this problem releasing a base to hold the new RPi. Meanwhile, ***RPi B+ and RPi 2 are not supported***.
 
