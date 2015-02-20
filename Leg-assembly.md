@@ -26,7 +26,7 @@ We have finished with the coxa. You can leave it apart for the moment.
 
 **2.1. Servo**
 
-Insert one servo in the hollow of the tibia. Tight the screws and remember to not assemble the horn.
+Insert one servo in the hollow of the tibia. Tight the M3x20 screws and remember to not assemble the horn.
 
 ![Tibia servo assembly](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Leg%20assembly/03%20-%20tibia%20%2B%20servo.jpg)
 
