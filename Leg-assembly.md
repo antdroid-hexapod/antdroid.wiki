@@ -12,11 +12,11 @@ Insert one of the custom servos in the hollow of the coxa. Be aware of the orien
 
 The space for the servo is quite small so be carefull to not broke the plastic or the servo doing to much pressure. You can file the inner hollow to do easier the insertion. 
 
-Once you finished, tight the four M3x16 screws (you can use even three of them) with the allen key. 
+Once you finished, tight the four M3x20 screws (you can use even three of them) with the allen key. 
 
 **1.2. Servo coxa 2**
 
-Insert another servo in the other hollow. This servo shouldn't have the horn assembled. As we did before, tigth four M3x16 screws.
+Insert another servo in the other hollow. This servo shouldn't have the horn assembled. As we did before, tigth four M3x20 screws.
 
 ![Servo coxa 2 Antdroid assembly](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Leg%20assembly/02%20-%20coxa%20%2B%20servo2.jpg)
 
