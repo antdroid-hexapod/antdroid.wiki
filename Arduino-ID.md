@@ -1,5 +1,7 @@
 #Arduino IDE
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [Raspbian OS](https://github.com/pando85/antdroid/wiki/Setup-guide#1-raspbian-os) > [Arduino IDE](https://github.com/pando85/antdroid/wiki/Arduino-ID)
+
 ##1. Installing Arduino-1.0.5
 ```bash
 $ sudo apt-get install arduino
