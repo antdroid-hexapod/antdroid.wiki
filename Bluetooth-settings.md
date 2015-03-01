@@ -1,5 +1,7 @@
 #Bluetooth settings
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [PS3 controller](https://github.com/pando85/antdroid/wiki/Setup-guide#3-ps3-controller) > [Bluetooth settings](https://github.com/pando85/antdroid/wiki/Bluetooth-settings)
+
 Insert your bluetooth USB dongle. Chech if your board recognises it.
 
 ```bash
