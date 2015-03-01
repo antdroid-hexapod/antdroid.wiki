@@ -1,5 +1,7 @@
 #Keyboard script
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [Remote control scripts](https://github.com/pando85/antdroid/wiki/Setup-guide#5-remote-control-scripts) > [Keyboard script](https://github.com/pando85/antdroid/wiki/Keyboard-script)
+
 ##1. Writing the script
 Create a new folder to hold the scripts together.
 
