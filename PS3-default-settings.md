@@ -1,5 +1,7 @@
 #PS3 default settings
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [PS3 controller](https://github.com/pando85/antdroid/wiki/Setup-guide#3-ps3-controller) > [PS3 default settings](https://github.com/pando85/antdroid/wiki/PS3-default-settings)
+
 ##1. Sticks, buttons and accelerometers simbols
 ```
     (LS):   Left stick.
