@@ -1,4 +1,4 @@
-#Raspbian OS
+#Raspbian
 
 [Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [Raspbian OS](https://github.com/pando85/antdroid/wiki/Setup-guide#1-raspbian-os) > [Raspbian](https://github.com/pando85/antdroid/wiki/Raspbian-OS)
 
