@@ -17,3 +17,10 @@ $ git clone https://github.com/ros-drivers/joystick_drivers.git
 $ cd ~/catkin_ws
 $ catkin_make
 ```
+
+
+-----------------------
+See also
+
+|[2. Bluetooth settings](https://github.com/pando85/antdroid/wiki/Bluetooth-settings)|[3. PS3 default settings](https://github.com/pando85/antdroid/wiki/PS3-default-settings)|
+|--------------|-----------|
