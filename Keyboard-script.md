@@ -47,6 +47,8 @@ $ ./keyboard_remote_control.sh
 
 Now you should see a window with the keys you can press to controll your hexapod. Enjoy!
 
+---------------------------------------------------
+
 See also:
 
 | [2. PS3 script](https://github.com/pando85/antdroid/wiki/PS3-script) | [3. Camera script](https://github.com/pando85/antdroid/wiki/Camera-script) |
