@@ -1,4 +1,7 @@
 #Ros robot_upstart
+
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [AntDroid package](https://github.com/pando85/antdroid/wiki/Setup-guide#2-antdroid-package) > [Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
+
 It's a package from Clearpath Robotics that allows us to create a suite of scripts to assist with launching background ROS processes on Ubuntu Linux PCs.
 
 ##1. Installing packages
