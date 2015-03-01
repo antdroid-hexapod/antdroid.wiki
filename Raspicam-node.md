@@ -1,5 +1,7 @@
 #Raspicam node
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [Raspberry camera](https://github.com/pando85/antdroid/wiki/Setup-guide#3-ps3-controller) > [Raspicam node](https://github.com/pando85/antdroid/wiki/Raspicam-node)
+
 ##1. Enable RaspiCam
 First of all we must to enable cam in our Raspberry Pi.
 
