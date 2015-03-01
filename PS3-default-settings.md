@@ -94,3 +94,9 @@
         (O):        Unused.
         ([]):       Unused.
 ```
+
+-----------------------
+See also
+
+|[1. PS3 drivers](https://github.com/pando85/antdroid/wiki/PS3-drivers)|[2. Bluetooth settings](https://github.com/pando85/antdroid/wiki/Bluetooth-settings)|
+|--------------|-----------|
