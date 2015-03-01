@@ -1,5 +1,7 @@
 #PS3 script
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [Remote control scripts](https://github.com/pando85/antdroid/wiki/Setup-guide#5-remote-control-scripts) > [PS3 script](https://github.com/pando85/antdroid/wiki/PS3-script)
+
 ##1. Writing the script
 Create a new folder to hold the scripts together. (Only if you haven't done this step before).
 
