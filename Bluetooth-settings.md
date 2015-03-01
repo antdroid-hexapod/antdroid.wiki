@@ -35,3 +35,11 @@ You'll see:
 Scanning ...
 	54:44:08:20:3B:AC	206
 ```
+
+
+
+-----------------------
+See also
+
+|[1. PS3 drivers](https://github.com/pando85/antdroid/wiki/PS3-drivers)|[3. PS3 default settings](https://github.com/pando85/antdroid/wiki/PS3-default-settings)|
+|--------------|-----------|
