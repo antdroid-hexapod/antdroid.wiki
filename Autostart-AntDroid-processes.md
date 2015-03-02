@@ -52,5 +52,5 @@ $ sudo usermod -g dialout pi
 ------------------------------
 See also:
 
-|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)
-|-----|--------|
+|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)|[4. Custom gait](https://github.com/pando85/antdroid/wiki/Custom-gait)|
+|-----|--------|--------|
