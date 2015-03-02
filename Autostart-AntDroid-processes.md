@@ -48,5 +48,9 @@ $ sudo usermod -g dialout pi
 ```
 **Note:**That's because robot_upstart launch roslaunch with setuidgid command before.
 
-|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|
-|-----|
+
+------------------------------
+See also:
+
+|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)
+|-----|--------|
