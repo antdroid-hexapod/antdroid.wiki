@@ -71,5 +71,5 @@ $ rostopic pub /Calibrate antdroid_msgs/Calibrate 0 0 252
 ------------------------------
 See also:
 
-|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
-|-----|--------|
+|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)|[4. Custom gait](https://github.com/pando85/antdroid/wiki/Custom-gait)|
+|-----|--------|---------|
