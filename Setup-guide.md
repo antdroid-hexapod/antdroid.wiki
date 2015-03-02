@@ -15,7 +15,8 @@ In this section you will learn how to clone the AntDroid package from the server
 
 ###2.1. [Git Package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)
 ###2.2. [Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)
-###2.1. [Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
+###2.3. [Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
+###2.4. [Custom gait](https://github.com/pando85/antdroid/wiki/Custom-gait)
 
 ##3. PS3 controller
 
