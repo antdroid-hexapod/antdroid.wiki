@@ -80,7 +80,8 @@ $ rm -rf ~/catkin_ws/build/antdroid/antdroid_antfirm
 
 * http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
+------------------------------
 See also:
 
-|[2. Robor upstart](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)|
-|-----|
+|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
+|-----|--------|
