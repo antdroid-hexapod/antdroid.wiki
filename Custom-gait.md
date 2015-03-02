@@ -1,5 +1,7 @@
 #Gaits
 
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [AntDroid package](https://github.com/pando85/antdroid/wiki/Setup-guide#2-antdroid-package) > [Custom gait](https://github.com/pando85/antdroid/wiki/Custom-gait)
+
 ## Change gait
 To change gait you need to send Gait message.
 
@@ -33,3 +35,10 @@ For example tripod gait with sequence: *{0, 1, 1, 0, 0, 1}*
 | 5   | 1            |
 
 So, first move is *legs{0,3,4}* and second move involves *legs{1,2,5}*
+
+---------------------
+
+See also:
+
+|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)|
+|-----|--------|------------|
