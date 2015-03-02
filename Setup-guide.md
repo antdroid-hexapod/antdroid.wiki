@@ -14,6 +14,7 @@ In this section you will learn from scratch how to install Raspbian and the ROS 
 In this section you will learn how to clone the AntDroid package from the servers of GitHub and how to auto-start the main processes of the program at boot-up.
 
 ###2.1. [Git Package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)
+###2.2. [Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)
 ###2.1. [Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
 
 ##3. PS3 controller
