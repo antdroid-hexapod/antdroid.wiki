@@ -83,5 +83,5 @@ $ rm -rf ~/catkin_ws/build/antdroid/antdroid_antfirm
 ------------------------------
 See also:
 
-|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
-|-----|--------|
+|[2. Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)|[4. Custom gait](https://github.com/pando85/antdroid/wiki/Custom-gait)|
+|-----|--------|------------|
