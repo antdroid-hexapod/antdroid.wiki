@@ -1,4 +1,7 @@
 #Calibration
+
+[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [AntDroid package](https://github.com/pando85/antdroid/wiki/Setup-guide#2-antdroid-package) > [Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)
+
 If your calibration is not completed you are not able to operate your hexapod.
 
 
@@ -63,3 +66,10 @@ If you **don't want to move the servo** when you calibrate it, you can turn off 
 ```bash
 $ rostopic pub /Calibrate antdroid_msgs/Calibrate 0 0 252
 ```
+
+
+------------------------------
+See also:
+
+|[1. Antdroid package](https://github.com/pando85/antdroid/wiki/Installing-Antdroid-package)|[3. Autostart AntDroid processes](https://github.com/pando85/antdroid/wiki/Autostart-AntDroid-processes)
+|-----|--------|
