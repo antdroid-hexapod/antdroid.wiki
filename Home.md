@@ -29,8 +29,8 @@ This wiki is the main source of documentation for users and developers working w
   <tr>
     <td class="tg-031e">AntDroid - why we built it and what it does</td>
     <td class="tg-031e">About the project, our community and how to contribute</td>
-    <td class="tg-031e">A step-by-step guide to assembly hardware of the hexapod.</td>
-    <td class="tg-031e">A step-by-step guide to install AntDroid</td>
+    <td class="tg-031e">A step - by - step guide to assembly hardware of the hexapod.</td>
+    <td class="tg-031e">A step - by - step guide to install AntDroid</td>
     <td class="tg-031e">Detailed technical documentation on AntDroid</td>
   </tr>
 </table>
