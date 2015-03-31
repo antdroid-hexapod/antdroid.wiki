@@ -7,10 +7,10 @@ In order to increase the stability of the structure, we are going to modify our 
 1. Remove the four long screws of the servo. You should be able to remove smoothly the bottom case. We are not going to use the old case so you can keep it or you can trow it to the garbage.
 
 2. Insert the new case in his place and thight the screws.
-![Servo AntDroid](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Servo%20assembly/01%20-%20servo%20+%20top%20custom%20case.jpg?raw=true)
+![Servo AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/servo/servo1.png)
 
 3. The final step is to set in the circular horn in its place. Do a little pressure on the horn until it reaches the top of the servo's axe. Tight the horn's screw.
-![Servo horn AntDroid](https://github.com/pando85/antdroid-hardware/blob/master/assembly/Servo%20assembly/02%20-%20servo%20+%20circular%20horn.jpg?raw=true)
+![Servo horn AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/servo/servo2.png)
 
 If you are going to do this step with all the servos at the same time, you should now that is better to only mount six horns. We are going to set in the rest of them while assembling the leg.
 
