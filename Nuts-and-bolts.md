@@ -45,7 +45,7 @@
     <td class="tg-031e">18</td>
   </tr>
   <tr>
-    <td class="tg-031e">Nut M3</td>
+    <td class="tg-031e">M3 nut self-locking</td>
     <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/bolts%2C%20nuts%2C%20washer/nut_M3.jpg" alt="nut_M3" height="50" width"50"></td>
     <td class="tg-031e">Pie</td>
     <td class="tg-031e">6</td>
