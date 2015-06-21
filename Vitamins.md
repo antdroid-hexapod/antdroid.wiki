@@ -54,8 +54,8 @@
     <td class="tg-031e">1</td>
   </tr>
   <tr>
-    <td class="tg-031e">Raspberry Pi Model B</td>
-    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/raspiB.jpg" alt="Raspberry Pi Model B"  height="75"></a></td>
+    <td class="tg-031e">RPi B/B+ or 2</td>
+    <td class="tg-031e"><img src="https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/vitamins/raspiB.jpg" alt="RPi B/B+ or 2 "  height="75"></a></td>
     <td class="tg-031e">1</td>
   </tr>
   <tr>
@@ -70,7 +70,7 @@
   </tr>
 </table>
 
-***WARN***: To date, Raspberry Pi(RPi) B+ and RPi 2 have been released. Due to design specifications, the ***AntDroid frame can ONLY hold RPi B (NOT model B+)***. This is due to the place of the holes that the RPi board have. In fact, RPi B+ and RPi 2 have more holes (4 instead 2). In future upgrades we are going to fix this problem releasing a base to hold the new RPi. Meanwhile, ***RPi B+ and RPi 2 are not supported***.
+***WARN***: To date, Raspberry Pi(RPi) B+ and RPi 2 have been released. We have designed two different cases for the top frame, one called ***base superior*** and a second one called ***base superior RPi2***. You have to print ***ONLY one*** of the two models depending on the model of RPi you have bought. We suggest you to buy the new model but we support the older one too if ou want to use it.
 
 
 Optional
