@@ -28,7 +28,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
 | [Pie](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Pie.stl)              |  0.1            | 50%       |    Yes   |         6        |             |  PLA or ABS         |
 
 
-The base superior RPI2 case is an upgrade from the base superior case. The new frame allow us to use the new Raspberry Pi 2 in the hexapod. You have to print only one of the two cases: the first if you have the RPi A or B and the second if you have the RPi B+ or RPi 2. If you are going to buy one them, we suggest you to buy the new one.
+***WARN***: To date, Raspberry Pi(RPi) B+ and RPi 2 have been released. We have designed two different cases for the top frame, one called ***base superior*** and a second one called ***base superior RPi2***. You have to print ***ONLY one*** of the two models depending on the model of RPi you have bought. We suggest you to buy the new model but we support the older one too if ou want to use it.
 
 -----------------------
 See also
