@@ -16,7 +16,7 @@ This wiki is the main source of documentation for users and developers working w
     <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/About">AntDroid</a></th>
     <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Community">Community</a></th>
     <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide">Assembly</a></th>
-    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Setup-guide">Sertup</a></th>
+    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Setup-guide">Setup</a></th>
     <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Technical-documentation">Documentation</th>
   </tr>
   <tr>
