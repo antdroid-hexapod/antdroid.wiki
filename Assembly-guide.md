@@ -12,8 +12,8 @@ This section of the wiki is dedicated to the printing and assembling of the phys
 ###2.2. [Leg assembly](https://github.com/pando85/antdroid/wiki/Leg-assembly)
 ###2.3. [Body assembly](https://github.com/pando85/antdroid/wiki/Body-assembly)
 
-##3. Electronical parts
+##3. Electronic parts
 ###3.1. [Arduino protoshield](https://github.com/pando85/antdroid/wiki/Arduino)
 ###3.2. [Raspberry Pi](https://github.com/pando85/antdroid/wiki/Raspberry-Pi)
-###3.3. [Accesories and wiring](https://github.com/pando85/antdroid/wiki/Accesories)
+###3.3. [Accessories and wiring](https://github.com/pando85/antdroid/wiki/Accesories)
 
