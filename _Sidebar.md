@@ -25,7 +25,7 @@
     	<ul id="expList">
     		<li><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide#1-hardware-components">Hardware components</a></li>
     		<li><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly">Assembly</a></li>
-    		<li><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide#3-electronical-parts">Electronical parts</a></li>
+    		<li><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide#3-electronical-parts">Electronic parts</a></li>
     	</ul>
     </li>
     <li>
