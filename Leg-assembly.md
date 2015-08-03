@@ -32,7 +32,7 @@ Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com
 
 **2.2. Foot**
 
-Hold the foot in position and tight the M3x16 screw throw the hollow. The foot has a groove where you should insert the M3 nut. If you dare, you can apply some heat to sing the nut into the melted plastic but be carefull to not damage the piece.
+Hold the foot in position and tight one [C type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt throw the hollow. The foot has a groove where you should insert one [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) nut. You can apply some heat to sing the nut into the melted plastic but be carefull to not damage the piece.
 
 ![Foot assemblt AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata4.png)
 
@@ -40,19 +40,19 @@ Hold the foot in position and tight the M3x16 screw throw the hollow. The foot h
 
 **3.1. Femur**
 
-Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) 2.5x6 screws in the horn to join the femur with the horn.
+Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts in the horn to join the femur with the horn.
 
 ![femur assembly Antdroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata5.png)
 
-To encrease the strength of the plastic axe you can tight a 2.5x10 screw in the hole it has. Use a Ø2.5 washer.
+To encrease the strength of the plastic axe you can tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole it has. Use a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
 
 **3.2. Femur and separator**
 
-Join the separator with one M2.5x20 screw to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
+Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
 
 ![Femur assembly Antdroid 2](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata6.png)
 
-Join the femur with the horn with two or four 2.5x6 screws and tight the screw of the horn to the servo's axe. Use another M2.5x20 screw to join the separator with the othe femur. To encrease the strength of the plastic axe, tight a 2.5x10 screw in the hole. Put a Ø2.5 washer.
+Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to join the separator with the other side of the femur. To encrease the strength of the plastic axe, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole. Put a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer between the femur and the bolt.
 
 -----------------------
 See also
