@@ -10,13 +10,13 @@ Insert one of the custom servos in the hollow of the coxa. Be aware of the orien
 
 ![Coxa servo assembly AntDroid](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata1.png)
 
-The space for the servo is quite small so be carefull to not broke the plastic or the servo doing to much pressure. You can file the inner hollow to do easier the insertion. 
+The space for the servo is quite small so be carefull to not broke the plastic or the servo putting to much pressure. You can file the inner hollow to do easier the insertion. 
 
 Once you finished, tight the four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts with the allen key. 
 
 **1.2. Servo coxa 2**
 
-Insert another servo in the other hollow. This servo shouldn't have the horn assembled. As we did before, tigth four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts.
+Insert another servo in the other hollow. This servo shouldn't have the horn assembled. As we did before, tigth four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts. Three coxas should have the servo pointing in one direction and the other three opposite them.
 
 ![Servo coxa 2 Antdroid assembly](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata2.png)
 
@@ -26,7 +26,7 @@ We have finished with the coxa. You can leave it apart for the moment.
 
 **2.1. Servo**
 
-Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and remember to not assemble the horn.
+Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and remember to not assemble the horn. As it happened with the coxas, three servos should be pointing one direction and the other ones should be assembled opposite them.
 
 ![Tibia servo assembly](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata3.png)
 
