@@ -2,7 +2,7 @@
 
 [Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly) > [Servo assembly](https://github.com/pando85/antdroid/wiki/Servo-assembly)
 
-In order to increase the stability of the structure, we are going to modify our MG 996 servos adding them a new bottom case. The first thing you have to do is to remove the old bottom case. 
+In order to increase the stability of the structure, we are going to modify our MG 996 servos turning the old bottom case into a new one. This modification adds a new plastic shaft in the bottom of the servo. This step must be done before we introduce the motor in its corresponding hole in order to make easier the assembly. The first step is to remove the old bottom case. 
 
 1. Remove the four long screws of the servo. You should be able to remove smoothly the bottom case. We are not going to use the old case so you can keep it or you can trow it to the trash.
 
