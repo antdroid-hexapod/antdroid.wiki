@@ -31,11 +31,10 @@ Join one leg with the upper body setting the horn of the servo in the groove tha
 
 ![Legs assembly](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/body/cuerpo4.png)
 
-The central positions of the servos are indicated below:
+The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with the body or with itself.
 
-![Legs assembly 2](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion2.jpg?raw=true)
-
-This step is extremely important in order to not damage the servomotos in the first boot of the robot because if the central positions of the servos are to away from the desired point, they can collide with the body.
+![Legs assembly 2](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion2.jpg)
+![Legs assembly 3](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion1.jpg)
 
 **3.2. Bottom case**
 
