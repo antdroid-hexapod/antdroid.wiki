@@ -31,6 +31,12 @@ Join one leg with the upper body setting the horn of the servo in the groove tha
 
 ![Legs assembly](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/body/cuerpo4.png)
 
+The central positions of the servos are indicated below:
+
+![Legs assembly 2](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion2.jpg?raw=true)
+
+This step is extremely important in order to not damage the servomotos in the first boot of the robot because if the central positions of the servos are to away from the desired point, they can collide with the body.
+
 **3.2. Bottom case**
 
 Assembly the bottom case to the body. Insert the plastic axes in the holes that the case has for them. As we mention before, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole of the axe to increase its resistance. Use a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
