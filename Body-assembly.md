@@ -6,7 +6,7 @@
 
 **1.1. Separators and Arduino**
 
-Insert the two body separators in their respective holes. If you have to do to much pressure, sand de top and the bottom of the pieces. Tight six [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts. 
+Insert the two body separators in their respective holes. It is highly recommended to sand de top and the bottom of the pieces if you have to do to much pressure to put them together . Tight six [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts. 
 
 ![Upper case](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/body/cuerpo1.png)
 
