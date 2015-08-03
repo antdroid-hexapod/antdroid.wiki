@@ -46,6 +46,10 @@ Put one femur in its correct place as indicated below. Set in the horn and tight
 
 To encrease the strength of the plastic axe you can tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole it has. Use a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
 
+The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
+
+![Legs assembly 3](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion1.jpg)
+
 **3.2. Femur and separator**
 
 Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
@@ -53,11 +57,6 @@ Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroi
 ![Femur assembly Antdroid 2](https://github.com/pando85/antdroid/blob/indigo-devel/wiki%20images/assembly/leg/pata6.png)
 
 Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to join the separator with the other side of the femur. To encrease the strength of the plastic axe, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole. Put a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer between the femur and the bolt.
-
-The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
-
-![Legs assembly 3](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion1.jpg)
-
 
 -----------------------
 See also
