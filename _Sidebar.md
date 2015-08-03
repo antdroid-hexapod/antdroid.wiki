@@ -7,7 +7,7 @@
         <ul>
             <li><a href=""></a>Why AntDroid?</li>
             <li><a href=""></a>What does it do?</li>
-            <li><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Repositories"></a>Repositories</li>
+            <li><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Repositories">Repositories</a></li>
             <li><a href=""></a>More information</li>
             <li><a href=""></a>Additional support / resources</li>
         </ul>
