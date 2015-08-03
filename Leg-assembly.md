@@ -54,6 +54,11 @@ Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroi
 
 Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to join the separator with the other side of the femur. To encrease the strength of the plastic axe, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole. Put a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer between the femur and the bolt.
 
+The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
+
+![Legs assembly 3](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion1.jpg)
+
+
 -----------------------
 See also
 
