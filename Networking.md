@@ -9,7 +9,7 @@ We are using EP-NG8508GS adapter which uses rt8192cu driver. This driver is not 
 
 In last Raspbian (2015-05-05) this driver is included in the kernel and its loaded as default.
 
-**NOTE:**If you have an older version you can update your kernel using this command: ```rpi-update```
+**NOTE:**If you have an older version you can update your kernel using this command ```rpi-update```.
 
 ## Interface configuration
 To create the network we need to change ```/etc/networking/interfaces```:
