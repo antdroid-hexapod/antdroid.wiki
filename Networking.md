@@ -8,6 +8,7 @@ In order to set up the network we will need to know if our driver support it.
 We are using EP-NG8508GS adapter which uses rt8192cu driver. This driver is not working with Ad-Hoc mode and we will need to install 8192cu instead.
 
 In last Raspbian (2015-05-05) this driver is included in the kernel and its loaded as default.
+**NOTE:If you have an older version you can update your kernel using this command: ```rpi-update```
 
 ## Interface configuration
 To create the network we need to change ```/etc/networking/interfaces```:
