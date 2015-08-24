@@ -39,8 +39,8 @@ default-lease-time 600;
 max-lease-time 7200;
 authoritative;
 log-facility local7;
-subnet 192.168.1.0 netmask 255.255.255.0 {
-  range 192.168.1.5 192.168.1.150;
+subnet 192.168.100.0 netmask 255.255.255.0 {
+  range 192.168.100.5 192.168.100.150;
 }
 ```
 
