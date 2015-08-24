@@ -36,7 +36,7 @@
     		<li><a href="https://github.com/pando85/antdroid/wiki/Setup-guide#3-ps3-controller">PS3 controller</a></li>
     		<li><a href="https://github.com/pando85/antdroid/wiki/Setup-guide#4-raspberry-camera">Raspberry camera</a></li>
             <li><a href="https://github.com/pando85/antdroid/wiki/Setup-guide#5-remote-control-scripts">Remote control scripts</a></li>
-            <li><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Networking><Networking</a></li>
+            <li><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Networking"><Networking</a></li>
     	</ul>
     </li>
     <li>
