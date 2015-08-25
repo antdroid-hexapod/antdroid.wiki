@@ -6,11 +6,8 @@
 
 <table class="tg">
   <tr>
-    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki"><img border="0" alt="W3Schools" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/home166.png" width="74" height="74"></th>
-    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/About"><img border="0" alt="About AntDroid" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/bulb19.png" width="74 height="74"></th>
-    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Community"><img border="0" alt="Community" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/profile29.png" width="74" height="74"></th>
-    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Assembly-guide"><img border="0" alt="Assembly" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/screwdriver26.png" width="74" height="74"></th>
+    <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki"><img border="0" alt="W3Schools" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/home166.png" width="74" height="74"></th>
+    <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide"><img border="0" alt="Assembly" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/screwdriver26.png" width="74" height="74"></th>
     <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Setup-guide"><img border="0" alt="Setup" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/notebook79.png" width="74" height="74"></th>
-    <th class="tg-031e"><a href="https://github.com/pando85/antdroid/wiki/Technical-documentation"><img border="0" alt="Documentation" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/setting5.png" width="74" height="74"></th>
   </tr>
 </table>
