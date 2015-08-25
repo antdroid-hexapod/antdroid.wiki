@@ -3,8 +3,7 @@
 
 - [Hardware-componentes](#hardware-componentes)
   - [3D printable parts](#3d-printable-parts)
-    - [3D printable parts](#3d-printable-parts-1)
-      - [Recommendations for printing](#recommendations-for-printing)
+    - [Recommendations for printing](#recommendations-for-printing)
   - [Bolts, nuts and washers](#bolts-nuts-and-washers)
   - [Vitamins](#vitamins)
 - [Assembly](#assembly)
@@ -38,11 +37,9 @@ The parts have been ***designed in CATIA  V5r21*** with a ***full parametric des
 
 Unfortunately, CATIA is not a free opensource program, so if you want to modify it, you will need a license. We would like to port it to a free software solution but, at the moment, it is not posible.
 
-
-### 3D printable parts
 All the parts have been exported to ***stl format***, so you can easily print them.
 
-#### Recommendations for printing
+### Recommendations for printing
 
 | Part             | Layer Height | Infill | Support  | Number of Pieces | Plastic (g) | Material   |
 |------------------|--------------|--------|----------|------------------|-------------|------------|
