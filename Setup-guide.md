@@ -1,6 +1,7 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Setup guide](#setup-guide)
   - [Raspbian OS](#raspbian-os)
     - [Installing Raspbian on Rasberry Pi](#installing-raspbian-on-rasberry-pi)
@@ -53,8 +54,8 @@
       - [DHCP server configuration](#dhcp-server-configuration)
   - [Calibration](#calibration)
     - [Default position](#default-position)
-  - [Starting calibration](#starting-calibration)
-  - [Sequence explanation](#sequence-explanation)
+    - [Starting calibration](#starting-calibration)
+    - [Sequence explanation](#sequence-explanation)
   - [Scripts](#scripts)
     - [Keyboard script](#keyboard-script)
       - [Writing the script](#writing-the-script)
@@ -538,8 +539,6 @@ And now you can connect to your Antdroid only connecting to the Wi-Fi and doing 
 
 ##Calibration
 
-[Setup](https://github.com/pando85/antdroid/wiki/Setup-guide) > [AntDroid package](https://github.com/pando85/antdroid/wiki/Setup-guide#2-antdroid-package) > [Hexapod calibration](https://github.com/pando85/antdroid/wiki/Hexapod-calibration)
-
 If your calibration is not completed you are not able to operate your hexapod.
 
 
@@ -554,7 +553,7 @@ If you start your hexapod without calibration process completed, hexapod will wr
 
 And it will move servos to that position so you can see the error.
 
-## Starting calibration
+### Starting calibration
 To start a calibration just start Antdroid and it will go to default calibration position.
 
 After that you must change the angles that you desire sending a Calibrate message:
@@ -777,7 +776,7 @@ Where type is defined like this table:
 
 Sequence is only for custom type.
 
-## Sequence explanation
+### Sequence explanation
 Sequence is a vector that coincide it member with leg and its vaule means the turn in which the leg is going to move.
 
 For example tripod gait with sequence: *{0, 1, 1, 0, 0, 1}*
