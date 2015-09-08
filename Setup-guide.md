@@ -113,11 +113,19 @@ network={
         psk="PASSWORD"
         proto=RSN
         key_mgmt=WPA-PSK
-        pairwise=TKIP
+        pairwise=CCMP
         auth_alg=OPEN
 }
 
 ```
+
+
+* **proto** could be either **RSN** (WPA2) or **WPA** (WPA1).
+* **key_mgmt** could be either **WPA-PSK** (most probably) or **WPA-EAP** (enterprise networks)
+* **pairwise** could be either **CCMP** (WPA2) or **TKIP** (WPA1)
+* **auth_alg** is most probably **OPEN**, other options are **LEAP** and **SHARED**
+
+
 ```bash
 $ sudo nano /mnt/etc/network/interfaces
 ```
