@@ -142,7 +142,8 @@ iface default inet static
    address 192.168.0.9
    netmask 255.255.255.0
    network 192.168.0.0
-   gateway 192.168.0.1 
+   gateway 192.168.0.1
+   dns-nameservers 8.8.8.8 8.8.4.4
 ```
 **NOTE:** change addess to the IP that you want to use for your raspi and put your correct values in netmask, network and gateway according to your wifi network.
 
