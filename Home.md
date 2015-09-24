@@ -7,7 +7,9 @@ This wiki is the main source of documentation for users and developers working w
 
 # [Assembly guide](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide)
 
-# [Setup guide](https://github.com/antdroid-hexapod/antdroid/wiki/Setup-guide)
+# [Installation guide](https://github.com/antdroid-hexapod/antdroid/wiki/Installation)
+
+# [Configuration guide](https://github.com/antdroid-hexapod/antdroid/wiki/Configuration)
 
 # [Repositories](https://github.com/antdroid-hexapod/antdroid/wiki/Repositories)
 
