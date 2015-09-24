@@ -253,8 +253,6 @@ If you are going to do this step with all the servos at the same time, you shoul
 
 ##Leg assembly
 
-[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly) > [Leg assembly](https://github.com/pando85/antdroid/wiki/Leg-assembly)
-
 ### Coxa
 
 **Servo coxa**
@@ -313,7 +311,6 @@ Join the femur with the horn with two or four [D type](https://github.com/antdro
 
 ##Body assembly
 
-[Assembly guide](https://github.com/pando85/antdroid/wiki/Assembly-guide) > [Assembly](https://github.com/pando85/antdroid/wiki/Assembly-guide#2-assembly) > [Body assembly](https://github.com/pando85/antdroid/wiki/Body-assembly)
 
 ###Bottom case
 
