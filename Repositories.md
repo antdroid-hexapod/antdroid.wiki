@@ -1,4 +1,12 @@
-[[_TOC_]]
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Repositories](#repositories)
+  - [Antdroid](#antdroid)
+  - [Antdroid-hardware](#antdroid-hardware)
+  - [Antdroid-board](#antdroid-board)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 #Repositories
 The AntDroid project is composed of three repositories in which you will find all you need to assembly and program your own device.

@@ -1,4 +1,30 @@
-[[_TOC_]]
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Hardware-componentes](#hardware-componentes)
+  - [3D printable parts](#3d-printable-parts)
+    - [Recommendations for printing](#recommendations-for-printing)
+  - [Bolts, nuts and washers](#bolts-nuts-and-washers)
+  - [Vitamins](#vitamins)
+- [Assembly](#assembly)
+  - [Servo assembly](#servo-assembly)
+  - [Leg assembly](#leg-assembly)
+    - [Coxa](#coxa)
+    - [Tibia](#tibia)
+    - [Full assembly](#full-assembly)
+  - [Body assembly](#body-assembly)
+    - [Bottom case](#bottom-case)
+    - [Upper case](#upper-case)
+    - [Legs](#legs)
+- [Electronic parts](#electronic-parts)
+  - [Arduino](#arduino)
+    - [Pin strips](#pin-strips)
+    - [Power supply headers](#power-supply-headers)
+    - [Schematic](#schematic)
+  - [Raspberry Pi](#raspberry-pi)
+  - [Accesories](#accesories)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
 This section of the wiki is dedicated to the printing and assembling of the physicall parts of the hexapod. It is divided in three sub section and you can acces them from the links below. You should check the guide in the proposed order.
