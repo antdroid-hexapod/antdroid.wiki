@@ -11,6 +11,8 @@ This wiki is the main source of documentation for users and developers working w
 
 # [Configuration guide](https://github.com/antdroid-hexapod/antdroid/wiki/Configuration)
 
+# [Advanced guide](https://github.com/antdroid-hexapod/antdroid/wiki/Advanced)
+
 # [Repositories](https://github.com/antdroid-hexapod/antdroid/wiki/Repositories)
 
 ### Wiki under construction.
