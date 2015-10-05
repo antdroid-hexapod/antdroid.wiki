@@ -42,6 +42,7 @@ sudo apt-get install ros-indigo-rosserial-arduino
 sudo apt-get install ros-indigo-rosserial
 sudo apt-get install ros-indigo-cv-bridge
 sudo apt-get install ros-indigo-joy
+sudo apt-get install ros-indigo-joystick-drivers
 sudo apt-get install ros-indigo-image-transport
 ```
 
