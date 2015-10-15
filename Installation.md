@@ -329,7 +329,7 @@ $ catkin_make
 
 #### Uploading firmware to arduino
 ```bash
-$ catkin_make antdroid_antfirm_firmware_antfirm-upload
+$ catkin_make antdroid_antfirm_firmware_upload
 ```
 
 ### Executing
@@ -354,7 +354,7 @@ If there are any changes you must recompile your firmware like before:
 ```bash
 $ cd ~/catkin_ws
 $ catkin_make
-$ catkin_make antdroid_antfirm_firmware_antfirm-upload
+$ catkin_make antdroid_antfirm_firmware_upload
 ```
 **Note:** if there are new antdroid_msgs added you must to remove your build/antdroid/antdroid_firmware dir.
 ```bash
