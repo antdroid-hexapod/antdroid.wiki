@@ -10,5 +10,7 @@
     <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide"><img border="0" alt="Assembly" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/screwdriver26.png" width="74" height="74"></th>
 <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Installation"><img border="0" alt="Setup" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/notebook79.png" width="74" height="74"></th>
     <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Configuration"><img border="0" alt="Configuration" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/password19.png" width="74" height="74"></th>
+    <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Advanced"><img border="0" alt="Advanced" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/notes27.png" width="74" height="74"></th>
+    <th class="tg-031e"><a href="https://github.com/antdroid-hexapod/antdroid/wiki/Repositories"><img border="0" alt="Repositories" src="https://github.com/antdroid-hexapod/antdroid/wiki/images/icons/download181.png" width="74" height="74"></th>
   </tr>
 </table>
