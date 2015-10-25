@@ -80,13 +80,13 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">A</td>
   </tr>
   <tr>
-    <td class="tg-031e">Bolt M3x20 cabeza hexagonal</td>
+    <td class="tg-031e">Bolt M3x20 hexagonal head</td>
     <td class="tg-031e">Servomotor</td>
     <td class="tg-031e">72</td>
     <td class="tg-031e">B</td>
   </tr>
   <tr>
-    <td class="tg-031e">Bolt M3X16 cabeza hexagonal</td>
+    <td class="tg-031e">Bolt M3X16 hexagonal head</td>
     <td class="tg-031e">Pie</td>
     <td class="tg-031e">6</td>
     <td class="tg-031e">C</td>
@@ -114,6 +114,12 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">Tapa modificada</td>
     <td class="tg-031e">18</td>
     <td class="tg-031e">G</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Bolt M4x16 hexagonal head</td>
+    <td class="tg-031e">Tapa modificada</td>
+    <td class="tg-031e">18</td>
+    <td class="tg-031e">H</td>
   </tr>
 </table>
 
