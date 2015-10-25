@@ -293,7 +293,7 @@ Put pressure on the 4x8x4 bearing to introduce it into the hole of the femur. Pu
 
 ![femur assembly Antdroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata5.png)
 
-Use two [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washers to ensure the union between the femur and the tibia. Put one in one side if the femur and other in the other side. Tight the four pieces with a [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washer.
+Use two [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washers to ensure the union between the femur and the tibia. Put one in one side if the femur and other in the other side. Tight the four pieces with a [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) nut.
 
 The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
 
