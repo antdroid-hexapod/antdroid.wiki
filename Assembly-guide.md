@@ -219,11 +219,6 @@ Optional
     <td class="tg-031e"><img src="https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/bluetooth.jpg" alt="USB Bluetooth" height="75"></td>
     <td class="tg-031e">1</td>
   </tr>
-  <tr>
-    <td class="tg-031e">USB hub external power supply</td>
-    <td class="tg-031e"><img src="https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/4-port-usb-hub-square.jpg" alt="USB hub external power supply" height="75"></td>
-    <td class="tg-031e">1</td>
-  </tr>
 </table>
 
 ***WARN***: The SBEC doesn't alert of a low battery charge. It is highly recommendable to add a voltage alarm to the LiPo battery in order to not damage it.
