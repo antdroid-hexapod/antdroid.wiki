@@ -305,7 +305,9 @@ Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroi
 
 ![Femur assembly Antdroid 2](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata6.png)
 
-Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to join the separator with the other side of the femur. To encrease the strength of the plastic axe, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolt in the hole. Put a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washer between the femur and the bolt.
+Put pressure on the 4x8x4 bearing to introduce it into the hole of the femur. Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolt to join the separator with the other side of the femur. 
+
+Use two [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washers to ensure the union between the femur and the tibia. Put one in one side if the femur and other in the other side. Tight the four pieces with a [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) nut.
 
 ##Body assembly
 
