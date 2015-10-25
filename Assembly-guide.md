@@ -54,7 +54,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
 | [Base superior RPI2](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Base%20superior%20RPI2.stl)    |      0.2     |   25%  |    No    |         1        |     158     |     PLA    |
 | [Separador cuerpo](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Separador%20cuerpo.stl) |      0.2     |   40%  |    No    |         2        |      19     |     ABS    |
 | [Soporte camara](https://github.com/pando85/antdroid-hardware/blob/master/stl/cuerpo/Soporte%20camara.stl)   |      0.2     |   40%  |    No    |         1        |      20     |     ABS    |
-| [Pie](https://github.com/pando85/antdroid-hardware/blob/master/stl/pierna/Pie.stl)              |  0.1            | 50%       |    Yes   |         6        |             |  PLA or ABS         |
+
 
 
 ***WARN***: To date, Raspberry Pi(RPi) B+ and RPi 2 have been released. We have designed two different cases for the top frame, one called ***base superior*** and a second one called ***base superior RPi2***. You have to print ***ONLY one*** of the two models depending on the model of RPi you have bought. We suggest you to buy the new model but we support the older one too if ou want to use it.
@@ -86,9 +86,9 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">B</td>
   </tr>
   <tr>
-    <td class="tg-031e">Bolt M3X16 hexagonal head</td>
-    <td class="tg-031e">Pie</td>
-    <td class="tg-031e">6</td>
+    <td class="tg-031e">Nut M4 autobloqueante</td>
+    <td class="tg-031e">Tapa modificada</td>
+    <td class="tg-031e">18</td>
     <td class="tg-031e">C</td>
   </tr>
   <tr>
@@ -112,7 +112,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
   <tr>
     <td class="tg-031e">Washer M4</td>
     <td class="tg-031e">Tapa modificada</td>
-    <td class="tg-031e">18</td>
+    <td class="tg-031e">36</td>
     <td class="tg-031e">G</td>
   </tr>
 </table>
