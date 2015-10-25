@@ -115,6 +115,12 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">36</td>
     <td class="tg-031e">G</td>
   </tr>
+  <tr>
+    <td class="tg-031e">Bearing 8x4x8</td>
+    <td class="tg-031e">Femur</td>
+    <td class="tg-031e">18</td>
+    <td class="tg-031e">H</td>
+  </tr>
 </table>
 
 ##Vitamins
