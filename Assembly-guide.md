@@ -289,11 +289,11 @@ Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com
 
 **Femur**
 
-Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts in the horn to join the femur with the horn.
+Put pressure on the 4x8x4 bearing to introduce it into the hole of the femur. Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts in the horn to join the femur with the horn.
 
 ![femur assembly Antdroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata5.png)
 
-To encrease the strength of the plastic axe you can tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole it has. Use a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
+Use two [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washers to ensure the union between the femur and the tibia. Put one in one side if the femur and other in the other side. Tight the four pieces with a [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
 
 The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
 
