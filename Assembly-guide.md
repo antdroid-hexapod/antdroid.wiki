@@ -278,11 +278,6 @@ Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com
 
 ![Tibia servo assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata3.png)
 
-**Foot**
-
-Hold the foot in position and tight one [C type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt throw the hollow. The foot has a groove where you should insert one [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) nut. You can apply some heat to sing the nut into the melted plastic but be carefull to not damage the piece.
-
-![Foot assemblt AntDroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata4.png)
 
 ###Full assembly
 
