@@ -110,7 +110,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">F</td>
   </tr>
   <tr>
-    <td class="tg-031e">Washer M3</td>
+    <td class="tg-031e">Washer M4</td>
     <td class="tg-031e">Tapa modificada</td>
     <td class="tg-031e">18</td>
     <td class="tg-031e">G</td>
