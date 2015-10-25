@@ -301,7 +301,7 @@ To encrease the strength of the plastic axe you can tight one [E type](https://g
 
 The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
 
-![Legs assembly 3](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion1.jpg)
+![Legs assembly 3](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/calibracion1.jpg)
 
 **Femur and separator**
 
@@ -345,7 +345,7 @@ Join one leg with the upper body setting the horn of the servo in the groove tha
 
 The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with the body.
 
-![Legs assembly 2](https://github.com/antdroid-hexapod/antdroid/blob/indigo-devel/wiki%20images/assembly/body/calibracion2.jpg)
+![Legs assembly 2](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/calibracion2.jpg)
 
 **Bottom case**
 
