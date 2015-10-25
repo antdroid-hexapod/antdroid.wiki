@@ -209,98 +209,7 @@ Scanning ...
 
 ###PS3 default settings
 
-* Sticks, buttons and accelerometers simbols
-```
-    (LS):   Left stick.
-    (RS):   Right stick.
-        
-        Modifier (<|>):  Left / Right .
-        Modifier (^|!^): Up /Down
-     
-    (AC): accelerometers.
-    
-    (X):    Cross button.
-    (/\):   Triangle button.
-    (O):    Circle button.
-    ([]):   Square button.
-    
-    (St):   Start button.
-    (Se):   Select button.
-    (Ps):   Ps button.
-    
-    (>) :   D-pad right.
-    (<) :   D-pad left.
-    (^) :   D-pad up.
-    (!^) :  D-pad down.
-    
-    (R1):   R1 button.
-    (R2):   R2 button.
-    (R3):   R3 button.
-    (L1):   L1 button.
-    (L2):   L2 button.
-    (L3):   L3 button.
-```
-
-* Behaviour
-
-  * Sticks
-
-```
-    (LS):              Walk.
-    (RS):              Balance (x, y axes).
-    (R2) + (RS)(<|>):  Balance (z axe). 
-```
-
-  * Accelerometers
-```
-    (L2) + (AC):       Balance movement (z). 
-```
-
-
-  * Buttons
-
-    
-    Configuration buttons
-```    
-        (^):        Increase speed.
-        (!^):       Decrease speed.
-        (>):        Increase height.
-        (<):        Decrease height.
-    
-        (R2) + (^): Increase foot distance.
-        (R2) + (!^):Decrease foot distance. 
-        (R2) + (>): Increase step length.
-        (R2) + (<): Decrease step length.
-     
-        (L2) + (^): Increase the sensibility of the accelerometers.
-        (L2) + (!^):Decrease the sensibility of the accelerometers.
-        (L2) + (>): Unused.
-        (L2) + (<): Unused.
-    
-        (R3):       Go to default balance position.
-        (L3):       Change gait: ripple/tripod.
-```    
-    Movements
-```   
-        (R1):       Rotate right.
-        (L1):       Rotate left.
-```    
-    Special buttons
-```    
-        (R2):       Action button. Has to be used with button/stick.
-        (L2):       Balance button. Has to be used with button/stick.
-```    
-    Unused
-```    
-        (St):       Unused.
-        (Se):       Unused.
-        (Ps):       Unused.
-        
-        (X):        Unused.
-        (/\):       Unused.
-        (O):        Unused.
-        ([]):       Unused.
-```
+![Antdroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/mandoPS3.png)
 
 
 ##Gaits
@@ -340,5 +249,4 @@ For example tripod gait with sequence: *{0, 1, 1, 0, 0, 1}*
 | 5   | 1            |
 
 So, first move is *legs{0,3,4}* and second move involves *legs{1,2,5}*
-
 
