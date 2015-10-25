@@ -247,7 +247,7 @@ In order to increase the stability of the structure, we are going to modify our 
 2. Insert the new case in his place and thight the screws.
 ![Servo AntDroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/servo/servo3.png)
 
-3. Glue the head of a M4x16mm hexagonal screw in the hexagonal groove.
+3. Glue the head of [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) screw in the hexagonal groove.
 
 4. The final step is to set in the circular horn in its place. Put pressure on the horn until it reaches the top of the servo's axe and tight the bolt of the horn.
 ![Servo horn AntDroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/servo/servo2.png)
@@ -266,11 +266,11 @@ Insert one of the custom servos in the hollow of the coxa. Be aware of the orien
 
 The space for the servo is quite small so be carefull to not broke the plastic or the servo putting to much pressure. You can file the inner hollow to do easier the insertion. 
 
-Once you finished, tight the four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts with the allen key. 
+Once you finished, tight the four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts with the allen key. 
 
 **Servo coxa 2**
 
-Insert another servo in the other hollow. This servo shouldn't have the horn assembled. As we did before, tigth four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts. Three coxas should have the servo pointing in one direction and the other three opposite them.
+Insert another servo in the other hollow. This servo shouldn't have the horn assembled. As we did before, tigth four [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts. Three coxas should have the servo pointing in one direction and the other three opposite them.
 
 ![Servo coxa 2 Antdroid assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata2.png)
 
@@ -280,7 +280,7 @@ We have finished with the coxa. You can leave it apart for the moment.
 
 **Servo**
 
-Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and remember to not assemble the horn. As it happened with the coxas, three servos should be pointing one direction and the other ones should be assembled opposite them.
+Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts and remember to not assemble the horn. As it happened with the coxas, three servos should be pointing one direction and the other ones should be assembled opposite them.
 
 ![Tibia servo assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata3.png)
 
@@ -289,11 +289,11 @@ Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com
 
 **Femur**
 
-Put pressure on the 4x8x4 bearing to introduce it into the hole of the femur. Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts in the horn to join the femur with the horn.
+Put pressure on the 4x8x4 bearing to introduce it into the hole of the femur. Put one femur in its correct place as indicated below. Set in the horn and tight it with the provided screw. Tight the two or four (as you wish) [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts in the horn to join the femur with the horn.
 
 ![femur assembly Antdroid](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata5.png)
 
-Use two [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washers to ensure the union between the femur and the tibia. Put one in one side if the femur and other in the other side. Tight the four pieces with a [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
+Use two [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washers to ensure the union between the femur and the tibia. Put one in one side if the femur and other in the other side. Tight the four pieces with a [F type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washer.
 
 The orientation of the servos is extremely important in order to not damage the servomotos in the first boot of the robot. If the central positions of the servos are to away from the desired point, the leg can collide with itself.
 
@@ -301,11 +301,11 @@ The orientation of the servos is extremely important in order to not damage the 
 
 **Femur and separator**
 
-Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
+Join the separator with one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolt to the femur you assembled in the last step and put to other femur in its place as seen below. We recommend you to brush up the holes of the separators with a 2.5 drill.
 
 ![Femur assembly Antdroid 2](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata6.png)
 
-Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to join the separator with the other side of the femur. To encrease the strength of the plastic axe, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole. Put a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer between the femur and the bolt.
+Join the femur with the horn with two or four [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts and tight the screw of the horn to the servo's axe. Use one [A type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt to join the separator with the other side of the femur. To encrease the strength of the plastic axe, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolt in the hole. Put a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) washer between the femur and the bolt.
 
 ##Body assembly
 
@@ -314,7 +314,7 @@ Join the femur with the horn with two or four [D type](https://github.com/antdro
 
 **Separators and Arduino**
 
-Insert the two body separators in their respective holes. It is highly recommended to sand de top and the bottom of the pieces if you have to do to much pressure to put them together . Tight six [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts. 
+Insert the two body separators in their respective holes. It is highly recommended to sand de top and the bottom of the pieces if you have to do to much pressure to put them together . Tight six [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts. 
 
 ![Upper case](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/cuerpo1.png)
 
@@ -327,7 +327,7 @@ Join the protoshield with the Arduino. This step should be completed when you ha
 
 ### Upper case
 
-Tight two [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts. The Raspberry Pi's USB should be facing the same side that the Arduino's USB.
+Tight two [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts. The Raspberry Pi's USB should be facing the same side that the Arduino's USB.
 
 ![Raspberry assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/cuerpo3.png)
 
@@ -335,7 +335,7 @@ Tight two [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts
 
 **Legs**
 
-Join one leg with the upper body setting the horn of the servo in the groove that the case has for it. Tight two [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolts for each leg you attach.
+Join one leg with the upper body setting the horn of the servo in the groove that the case has for it. Tight two [D type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolts for each leg you attach.
 
 ![Legs assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/cuerpo4.png)
 
@@ -345,7 +345,7 @@ The orientation of the servos is extremely important in order to not damage the 
 
 **Bottom case**
 
-Assembly the bottom case to the body. Insert the plastic axes in the holes that the case has for them. As we mention before, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) bolt in the hole of the axe to increase its resistance. Use a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
+Assembly the bottom case to the body. Insert the plastic axes in the holes that the case has for them. As we mention before, tight one [E type](https://github.com/antdroid-hexapod/antdroid/wiki/Assembly-guide#bolts-nuts-and-washers) bolt in the hole of the axe to increase its resistance. Use a [G type](https://github.com/antdroid-hexapod/antdroid/wiki/Bolts,-nuts-and-washers) washer.
 
 ![full assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/cuerpo5.png)
 
