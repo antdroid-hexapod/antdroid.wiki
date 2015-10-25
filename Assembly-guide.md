@@ -98,7 +98,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">D</td>
   </tr>
   <tr>
-    <td class="tg-031e">Bolt 2.2x10 autorroscante</td>
+    <td class="tg-031e">Bolt M4x16 hexagonal head</td>
     <td class="tg-031e">Tapa modificada</td>
     <td class="tg-031e">18</td>
     <td class="tg-031e">E</td>
@@ -114,12 +114,6 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">Tapa modificada</td>
     <td class="tg-031e">18</td>
     <td class="tg-031e">G</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">Bolt M4x16 hexagonal head</td>
-    <td class="tg-031e">Tapa modificada</td>
-    <td class="tg-031e">18</td>
-    <td class="tg-031e">H</td>
   </tr>
 </table>
 
