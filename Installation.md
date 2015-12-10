@@ -56,12 +56,11 @@
 In this section you will learn from scratch how to install Raspbian and the ROS framework in your Raspberry Pi, how to configure your OS and how to connect remotely to the hexapod from your computer.
 
 ### Installing Raspbian on Rasberry Pi
-First of all, download the last raspbian version from:
-http://www.raspberrypi.org/downloads/
+To begin, download the last version of the Raspbian OS from [this link](http://www.raspberrypi.org/downloads/)
 
-In our case we use: *2014-12-24-wheezy-raspbian*
+In our case we downloaded the *2014-12-24-wheezy-raspbian* version.
 
-Insert the Rasp SD card to your pc and you can copy your image like if you are a linux user:
+Plug the Rasp SD card in your PC and copy the image.
 ```bash
 $ sudo umount /dev/sdb
 $ sudo dd bs=1M if=2014-12-24-wheezy-raspbian.img of=/dev/sdb
