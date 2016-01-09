@@ -355,24 +355,7 @@ The battery can be allocated on the upper case.
 
 ![battery](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/body/cuerpo7.png)
 
-#Electronic parts
 
-The electronic system is made up of the following components
-
-- LiPo battery
-- DC/DC converters
-  - SBEC
-  - USB converter
-- LiPo alarm
-
-##LiPo battery
-
-Minimum requirements:
-- 1x 3 cell battery
-
-##LiPo alarm
-
-There are two ways to plug the alarm in, which are shown below:
 #Electronic parts
 
 The electronic system is made up of the following components
