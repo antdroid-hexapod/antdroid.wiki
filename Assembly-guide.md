@@ -384,3 +384,5 @@ There are two ways to plug the alarm in, which are shown below:
 
 Due to its simplicity, we recommend the first wiring. 
 
+##Arduino
+The Arduino MEGA has a protoshield which makes easier connecting the servos to the microcontroller. The protoshield integrates 18 triterminal connectors welded directly to the PCB, one for each servomotor. The shield has a negative and a positive track to power all the servomotors.
