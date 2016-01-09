@@ -386,8 +386,15 @@ There are two ways to plug the alarm in, which are shown below:
 Due to its simplicity, we recommend the first wiring. 
 
 ##Arduino
-The Arduino MEGA has a protoshield which makes easier connecting the servos to the microcontroller. The protoshield integrates 18 triterminal connectors welded directly to the PCB, one for each servomotor. The shield has a negative and a positive track to power all the servomotors. So, the of the pins of the triterminal connector is welded to the negative, the second to the positive and the third pin is connected to one of the digital pin outputs of the Arduino. 
+The Arduino MEGA has a protoshield which makes easier connecting the servos to the microcontroller. The protoshield integrates 18 triterminal connectors welded directly to the PCB, one for each servomotor. 
+
+
+![](https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/entrada-triterminal.JPG)
+
+The shield has a negative and a positive track to power all the servomotors. So, one of the pins of the triterminal connector has to be welded to the negative, a second one to the positive and the last pin has to be connected to one of the digital pin outputs of the Arduino. Usually, the red wire of the servo has to be connected to the positive, the brown wire to the negative and the orange wire is for the signal, so be carefull while welding the power tracks to the triterminal pins. A wrong connection may destroy your servomotors.
 
 ![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/Arduino-protoboard-bb.png)
 
 The protoshield and the servos are powered by the 20A SBEC. It is highly recommendable to unify the ground of the SBEC with the ground of the Arduino.
+
+![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/Servomotores.png)
