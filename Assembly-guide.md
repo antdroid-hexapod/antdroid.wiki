@@ -357,14 +357,19 @@ The battery can be allocated on the upper case.
 
 #Electronic parts
 
-##Arduino
+The electronic system is made up of the following components
 
-### Pin strips
+- LiPo battery
+- DC/DC converters
+  - SBEC
+  - USB converter
+- LiPo alarm
 
-### Power supply headers
+##LiPo battery
 
-### Schematic
+Minimum requirements:
+- 1x 3 cell battery
 
-##Raspberry Pi
+##LiPo alarm
 
-##Accesories
+There are two ways to plug the alarm in, which are shown below:
