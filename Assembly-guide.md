@@ -386,7 +386,7 @@ There are two ways to plug the alarm in, which are shown below:
 Due to its simplicity, we recommend the first wiring. 
 
 ##Arduino
-The Arduino MEGA has a protoshield which makes easier connecting the servos to the microcontroller. The protoshield integrates 18 triterminal connectors welded directly to the PCB, one for each servomotor. 
+The Arduino MEGA has a protoshield which makes easier connecting the servos to the microcontroller. The protoshield integrates 18 triterminal connectors welded directly to the PCB, one for each servomotor. The Arduino MEGA has a A-B USB wire wich connects the microcontroler with the Raspberry Pi.
 
 
 ![](https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/entrada-triterminal.JPG)
@@ -398,3 +398,4 @@ The shield has a negative and a positive track to power all the servomotors. So,
 The protoshield and the servos are powered by the 20A SBEC. It is highly recommendable to unify the ground of the SBEC with the ground of the Arduino. The MG996R works fine with a 6v input, so the SBEC can be set to this voltage thanks to the jumper that it has.
 
 ![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/Servomotores.png)
+
