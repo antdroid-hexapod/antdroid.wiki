@@ -383,6 +383,12 @@ The electronic system is made up of the following components
   - USB converter
 - LiPo alarm
 
+The next schematic shows a general overview of the electrical system of the Antdroid:
+
+![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/esquema-alimentacion.png)
+
+A USB hub was involved in the first assembly in order to allow us to connect the WIFI and the BT dongles (one of the Raspberry Pi's USB ports is used by the Arduino). The RPi2 and the RPi B+, which have 4 USB ports instead of 2, fixed that problem. Nevertheles, the robot can be operated using just the WIFI connection.
+
 ##LiPo battery
 
 Minimum requirements:
@@ -394,3 +400,4 @@ There are two ways to plug the alarm in, which are shown below:
 ![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/esquematico-alarma.png)
 
 Due to its simplicity, we recommend the first wiring. 
+
