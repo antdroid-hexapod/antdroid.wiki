@@ -395,6 +395,6 @@ The shield has a negative and a positive track to power all the servomotors. So,
 
 ![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/Arduino-protoboard-bb.png)
 
-The protoshield and the servos are powered by the 20A SBEC. It is highly recommendable to unify the ground of the SBEC with the ground of the Arduino.
+The protoshield and the servos are powered by the 20A SBEC. It is highly recommendable to unify the ground of the SBEC with the ground of the Arduino. The MG996R works fine with a 6v input, so the SBEC can be set to this voltage thanks to the jumper that it has.
 
 ![](https://github.com/antdroid-hexapod/antdroid/wiki/images/electricalsystem/Servomotores.png)
