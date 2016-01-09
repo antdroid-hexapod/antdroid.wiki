@@ -376,6 +376,7 @@ A USB hub was involved in the first assembly in order to allow us to connect the
 
 Minimum requirements:
 - 1x 3 cell battery
+- Current rating of at least 10 A.
 
 ##LiPo alarm
 
