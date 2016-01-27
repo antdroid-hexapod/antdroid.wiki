@@ -16,7 +16,7 @@
     - [Move servos while calibrating](#move-servos-while-calibrating)
   - [PS3 controller](#ps3-controller)
     - [PS3 drivers in ROS](#ps3-drivers-in-ros)
-    - [Bluetooth settings](#bluettoth-settings)
+    - [Bluetooth settings](#bluetooth-settings)
     - [PS3 default settings](#ps3-default-settings)
   - [Gaits](#gaits)
     - [Change gait](#change-gait)
