@@ -11,7 +11,15 @@
   - [Calibration](#calibration)
     - [Default position](#default-position)
     - [Starting calibration](#starting-calibration)
-        MISSING THINGS HERE
+    - [Completed calibration](#completed-calibration)
+    - [Current Calibration](#current-calibration)
+    - [Move servos while calibrating](#move-servos-while-calibrating)
+  - [PS3 controller](#ps3-controller)
+    - [PS3 drivers in ROS](#ps3-drivers-in-ros)
+    - [Bluetooth settings](#bluettoth-settings)
+    - [PS3 default settings](#ps3-default-settings)
+  - [Gaits](#gaits)
+    - [Change gait](#change-gait)
     - [Sequence explanation](#sequence-explanation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
