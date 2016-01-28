@@ -142,7 +142,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">18</td>
   </tr>
   <tr>
-    <td class="tg-031e">Rubber End Cap D10mm/td>
+    <td class="tg-031e">Rubber End Cap D10mm</td>
     <td class="tg-031e"><img src="https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/end-cap.jpg" alt="Rubber end cap "  height="75"></a></td>
     <td class="tg-031e">6</td>
   </tr>
