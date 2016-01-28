@@ -142,6 +142,11 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">18</td>
   </tr>
   <tr>
+    <td class="tg-031e">Rubber End Cap D10mm/td>
+    <td class="tg-031e"><img src="https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/end-cap.jpg" alt="Rubber end cap "  height="75"></a></td>
+    <td class="tg-031e">6</td>
+  </tr>
+  <tr>
     <td class="tg-031e">Lipo Battery (2S or above)</td>
     <td class="tg-031e"><img src="https://github.com/antdroid-hexapod/antdroid/wiki/images/vitamins/lipo.jpg" alt="Lipo Battery"  height="75"></a></td>
     <td class="tg-031e">1</td>
@@ -284,6 +289,8 @@ Insert one servo in the hollow of the tibia. Tight 4 [B type](https://github.com
 
 ![Tibia servo assembly](https://github.com/antdroid-hexapod/antdroid/wiki/images/assembly/leg/pata3.png)
 
+**Foot**
+Remember to add the rubber end cup to the end of the leg.
 
 ###Full assembly
 
