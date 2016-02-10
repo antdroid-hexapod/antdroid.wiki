@@ -304,7 +304,7 @@ Then you must add this line to your .bashrc:
 $ echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc
 ```
 
-### Compiling antdroid packages
+### Compiling Antdroid packages
 
 #### Dependencies needed
 **Rosserial**: rosserial, rosserial_arduino, rosserial_msgs.
@@ -313,11 +313,11 @@ $ cd ~/catkin_ws/src
 $ git clone https://github.com/ros-drivers/rosserial.git
 ```
 
-#### Antdroid package
-To install android package:
+#### Antdroid packages
+To copy Antdroid packages source:
 ```bash
 $ cd ~/catkin_ws/src
-$ git clone https://github.com/pando85/antdroid.git 
+$ git clone https://github.com/antdroid-hexapod/antdroid.git 
 ```
 #### Compiling
 To compile all, just do:
