@@ -11,7 +11,7 @@ To add ROS repositories to your Ubuntu distribution you must follow one of this 
 Once you have added ROS repositories you will need to install this basics ROS packages which are ROS dependencies for Antdroid: 
 
 ```bash
-$ sudo apt-get install ros-indigo-ros-comm ros-indigo-diagnostics ros-indigo-joystick-drivers ros-indigo-rosserial-arduino ros-indigo-robot-upstart ros-indigo-bond-core ros-indigo-dynamic-reconfigure ros-indigo-nodelet-core ros-indigo-class-loader ros-indigo-image-common ros-indigo-vision-opencv ros-indigo-image-transport-plugins 
+$ sudo apt-get install ros-indigo-ros-comm ros-indigo-diagnostics ros-indigo-joystick-drivers ros-indigo-rosserial ros-indigo-rosserial-server ros-indigo-rosserial-arduino ros-indigo-robot-upstart ros-indigo-bond-core ros-indigo-dynamic-reconfigure ros-indigo-nodelet-core ros-indigo-class-loader ros-indigo-image-common ros-indigo-vision-opencv ros-indigo-image-transport-plugins 
 ```
 ## Environment setup
 This allow you to access ROS commands:
