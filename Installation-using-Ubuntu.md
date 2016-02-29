@@ -1,10 +1,33 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Installation using Ubuntu](#installation-using-ubuntu)
+  - [Adding ROS repositories](#adding-ros-repositories)
+  - [Installing ROS packages](#installing-ros-packages)
+  - [Environment setup](#environment-setup)
+    - [References](#references)
+  - [Additional dependencies](#additional-dependencies)
+  - [Raspicam node](#raspicam-node)
+    - [Installation](#installation)
+  - [Antdroid package](#antdroid-package)
+    - [Create catkin_ws](#create-catkin_ws)
+    - [Compiling Antdroid packages](#compiling-antdroid-packages)
+      - [Antdroid packages](#antdroid-packages)
+      - [Compiling](#compiling)
+      - [Uploading firmware to arduino](#uploading-firmware-to-arduino)
+    - [Upgrading](#upgrading)
+  - [Antdroid service](#antdroid-service)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 
 # Installation using Ubuntu
 We recommend Ubuntu 14.04.
 ## Adding ROS repositories
 To add ROS repositories to your Ubuntu distribution you must follow one of this guides: (until `sudo apt-get update`)
-* [UbuntuARM](http://wiki.ros.org/indigo/Installation/UbuntuARM)(Raspberry Pi 2)
+* [UbuntuARM](http://wiki.ros.org/indigo/Installation/UbuntuARM)(Raspberry Pi 2 and 3)
 * [Ubuntu](http://wiki.ros.org/indigo/Installation/Ubuntu)
 
 ## Installing ROS packages
