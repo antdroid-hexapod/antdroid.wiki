@@ -264,7 +264,7 @@ $ source /opt/ros/indigo/setup.bash
 ```bash
 $ sudo apt-get install arduino
 $ cd /tmp
-$ wget http://arduino.googlecode.com/files/arduino-1.0.5-linux32.tgz
+$ wget http://arduino.googlecode.com/files/arduino-1.0.5-linux32.tgz (deprecated)
 $ tar zxvf arduino-1.0.5-linux32.tgz
 $ cd arduino-1.0.5
 $ rm -rf hardware/tools
@@ -277,10 +277,48 @@ $ cp -ru examples /usr/share/doc/arduino-core
 $ cp -ru reference /usr/share/doc/arduino-core
 ```
 
+**NOTE:** The open-source Arduino IDE has reached the 1.6.6 release recently with lots of changes. However, the version in the repository is still 1.0.5. This version is still completely functional and you wont have any kind of problem for uploading the code to your Arduino from this IDE.
 
 ### References
 * http://tech.cyborg5.com/2013/05/30/irlib-tutorial-part-3d-installing-the-arduino-ide-on-a-raspberry-pi/
 
+Once you have installed the Arduino IDE, plug the board in the Raspberry. Depending on your Arduino model you will have to configure certain parameters.
+
+```bash
+$ ls -l /dev
+´´´
+
+Unplug the Arduino from the Raspberry and run the line again. You will find that one of the devices is no longer available. Now, start by listing the permissions of the Arduino. Plug the Arduino in again
+
+```bash
+$ ls -l /dev/ttyACMX
+$ ls -l /dev/ttyUSBX (less common)
+´´´ 
+
+You have to choose one of the lines above according to your device. The X is the number of the device. You will see something similar to: 
+
+```bash
+$ crw-rw-XX- 1 root dialout 166, 0 2009-10-27 14:18 /dev/ttyACM0
+´´´ 
+
+If XX is rw: the Arduino is configured properly. 
+If XX is --: the Arduino is not configured properly and you need to: 
+
+```bash
+$ sudo chmod a+rw /dev/ttyACMX 
+  Or
+$ sudo chmod a+rw /dev/ttyUSBX 
+´´´
+ 
+If your device was ttyUSBX you have to change some lines in the Antdroid firmware.
+antdroid/antdroid_antfirm/firmware/CMakeLists.txt
+  PORT /dev/ttyACM0 -> PORT /dev/ttyUSB0
+
+antdroid-hexapod/antdroid/antfirm.launch
+ <param name="~port" value="/dev/ttyACM0" /> --> <param name="~port" value="/dev/ttyUSB0" />
+
+antdroid-hexapod/antdroid/antfirm_debug.launch
+ <param name="~port" value="/dev/ttyACM0" /> --> <param name="~port" value="/dev/ttyUSB0" />
 
 ## Antdroid package
 In this section you will learn how to clone the Antdroid package from the servers of GitHub and how to install and compile it.
