@@ -307,7 +307,7 @@ $ echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc
 ### Compiling Antdroid packages
 
 #### Dependencies needed
-**Rosserial**: rosserial, rosserial_arduino, rosserial_msgs.
+**Rosserial**: rosserial, rosserial_arduino, rosserial_msgs, joy.
 ```bash
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/ros-drivers/rosserial.git
