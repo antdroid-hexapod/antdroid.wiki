@@ -313,13 +313,16 @@ $ sudo chmod a+rw /dev/ttyUSBX
  
 If your device was ttyUSBX you have to change some lines in the Antdroid firmware.
 antdroid/antdroid_antfirm/firmware/CMakeLists.txt
-  PORT /dev/ttyACM0 -> PORT /dev/ttyUSB0
+  **PORT /dev/ttyACM0** turns into 
+  **PORT /dev/ttyUSB0**
 
 antdroid-hexapod/antdroid/antfirm.launch
- <param name="~port" value="/dev/ttyACM0" /> --> <param name="~port" value="/dev/ttyUSB0" />
+  **value="/dev/ttyACM0"** turns into
+  **value="/dev/ttyUSB0"**
 
 antdroid-hexapod/antdroid/antfirm_debug.launch
- <param name="~port" value="/dev/ttyACM0" /> --> <param name="~port" value="/dev/ttyUSB0" />
+  **value="/dev/ttyACM0"** turns into
+  **value="/dev/ttyUSB0"**
 
 ## Antdroid package
 In this section you will learn how to clone the Antdroid package from the servers of GitHub and how to install and compile it.
