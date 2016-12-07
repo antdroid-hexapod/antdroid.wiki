@@ -382,7 +382,7 @@ Replace the line:
 ```bash
 $ <param name="~port" value="/dev/ttyACM0" />
 by
-$ <param name="~port" value="/dev/ttyUSB" />
+$ <param name="~port" value="/dev/ttyUSB0" />
 ```
 
 Finally, run:
