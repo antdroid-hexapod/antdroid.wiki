@@ -288,41 +288,29 @@ Once you have installed the Arduino IDE, plug the board in the Raspberry. Depend
 $ ls -l /dev
 ```
 
-Unplug the Arduino from the Raspberry and run the line again. You will find that one of the devices is no longer available. Now, start by listing the permissions of the Arduino. Plug the Arduino in again
+Unplug the Arduino from the Raspberry and run the line again. You will find that one of the devices is no longer available. Now, start by listing the permissions of the Arduino. Plug the Arduino in again and choose one of the lines below according to your device, where the X is the number of the device.
 
 ```bash
 $ ls -l /dev/ttyACMX
-  Or
 $ ls -l /dev/ttyUSBX (less common)
 ```
 
-You have to choose one of the lines above according to your device. The X is the number of the device. You will see something similar to: 
+You will see something similar to: 
 
 ```bash
-$ crw-rw-XX- 1 root dialout 166, 0 2009-10-27 14:18 /dev/ttyACM0
+$ crw-rw-XX- 1 root dialout 166, 0 20016-10-27 14:18 /dev/ttyACM0
 ```
 
 If XX is rw: the Arduino is configured properly. 
-If XX is --: the Arduino is not configured properly and you need to: 
+If XX is --: the Arduino is not configured properly and you need to exectute one of the two lines below: 
 
 ```bash
 $ sudo chmod a+rw /dev/ttyACMX 
-  Or
 $ sudo chmod a+rw /dev/ttyUSBX 
 ```
  
-If your device was ttyUSBX you have to change some lines in the Antdroid firmware.
-antdroid/antdroid_antfirm/firmware/CMakeLists.txt
-  **PORT /dev/ttyACM0** turns into 
-  **PORT /dev/ttyUSB0**
+If your device was ttyUSBX you have to change some lines in the Antdroid firmware, but this will be explained later. For further details, please check the next section.
 
-antdroid-hexapod/antdroid/antfirm.launch
-  **value="/dev/ttyACM0"** turns into
-  **value="/dev/ttyUSB0"**
-
-antdroid-hexapod/antdroid/antfirm_debug.launch
-  **value="/dev/ttyACM0"** turns into
-  **value="/dev/ttyUSB0"**
 
 ## Antdroid package
 In this section you will learn how to clone the Antdroid package from the servers of GitHub and how to install and compile it.
@@ -372,6 +360,42 @@ $ catkin_make
 ```bash
 $ catkin_make antdroid_antfirm_firmware_upload
 ```
+
+If your Arduino board was connected to the Raspberry through the ttyUSB port, then you have to change the following lines in the code:
+
+```bash
+$ sudo nano ~/catkin_ws/sr/antdroid/antdroid_antfirm/firmware/CMakeLists.txt
+```
+Replace the line 
+```bash
+$ PORT /dev/ttyACM0
+by
+$ PORT /dev/ttyUSB0
+```
+
+Now run the line
+```bash
+$ sudo nano ~/catkin_ws/src/antdroid/antdroid_antfirm/launch/antfirm.launch
+```
+
+Replace the line:
+```bash
+$ <param name="~port" value="/dev/ttyACM0" />
+by
+$ <param name="~port" value="/dev/ttyUSB" />
+```
+
+Finally, run:
+```bash
+$ sudo nano ~/catkin_ws/src/antdroid/antdroid_antfirm/launch/antfirm_debug.launch
+```
+Replace the line:
+```bash
+$ <param name="~port" value="/dev/ttyACM0" />
+by
+$ <param name="~port" value="/dev/ttyUSB0" />
+```
+
 
 ### Executing
 
