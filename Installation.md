@@ -286,20 +286,21 @@ Once you have installed the Arduino IDE, plug the board in the Raspberry. Depend
 
 ```bash
 $ ls -l /dev
-´´´
+```
 
 Unplug the Arduino from the Raspberry and run the line again. You will find that one of the devices is no longer available. Now, start by listing the permissions of the Arduino. Plug the Arduino in again
 
 ```bash
 $ ls -l /dev/ttyACMX
+  Or
 $ ls -l /dev/ttyUSBX (less common)
-´´´ 
+```
 
 You have to choose one of the lines above according to your device. The X is the number of the device. You will see something similar to: 
 
 ```bash
 $ crw-rw-XX- 1 root dialout 166, 0 2009-10-27 14:18 /dev/ttyACM0
-´´´ 
+```
 
 If XX is rw: the Arduino is configured properly. 
 If XX is --: the Arduino is not configured properly and you need to: 
@@ -308,7 +309,7 @@ If XX is --: the Arduino is not configured properly and you need to:
 $ sudo chmod a+rw /dev/ttyACMX 
   Or
 $ sudo chmod a+rw /dev/ttyUSBX 
-´´´
+```
  
 If your device was ttyUSBX you have to change some lines in the Antdroid firmware.
 antdroid/antdroid_antfirm/firmware/CMakeLists.txt
