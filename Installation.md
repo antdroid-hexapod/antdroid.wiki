@@ -255,6 +255,11 @@ Then you must reboot or execute:
 $ source /opt/ros/indigo/setup.bash
 ```
 
+You have to install one more package to add the PS3 control to the ROS environment:
+```bash
+$ sudo apt-get install ros-indigo-joy
+```
+
 ### References
 * http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi
 
@@ -337,7 +342,7 @@ $ echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc
 ### Compiling Antdroid packages
 
 #### Dependencies needed
-**Rosserial**: rosserial, rosserial_arduino, rosserial_msgs, joy.
+**Rosserial**: rosserial, rosserial_arduino, rosserial_msgs.
 ```bash
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/ros-drivers/rosserial.git
