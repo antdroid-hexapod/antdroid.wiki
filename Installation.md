@@ -334,6 +334,8 @@ $ cd ~/catkin_ws/
 $ catkin_make
 ```
 
+**NOTE:** If you get a _compiler internal error_ while compiling ude to problems with the rosserial package, unplug the WIFI dongle and recompile.
+
 Then you must add this line to your .bashrc:
 ```bash
 $ echo 'source ~/catkin_ws/devel/setup.bash' >> ~/.bashrc
