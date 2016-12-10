@@ -255,11 +255,6 @@ Then you must reboot or execute:
 $ source /opt/ros/indigo/setup.bash
 ```
 
-You have to install one more package to add the PS3 control to the ROS environment:
-```bash
-$ sudo apt-get install ros-indigo-joy
-```
-
 ### References
 * http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi
 
