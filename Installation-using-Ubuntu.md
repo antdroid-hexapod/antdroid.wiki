@@ -96,7 +96,7 @@ $ catkin_make
 
 #### Uploading firmware to arduino
 ```bash
-$ catkin_make antdroid_antfirm_firmware_upload | rm -rf build && catkin_make antdroid_antfirm_firmware_upload'
+$ catkin_make antdroid_antfirm_firmware_upload || rm -rf build && catkin_make antdroid_antfirm_firmware_upload'
 ```
 
 ### Upgrading
