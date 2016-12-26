@@ -264,7 +264,7 @@ $ source /opt/ros/indigo/setup.bash
 ```bash
 $ sudo apt-get install arduino
 $ cd /tmp
-$ wget http://arduino.googlecode.com/files/arduino-1.0.5-linux32.tgz (deprecated)
+$ wget http://downloads.arduino.cc/arduino-1.0.5-linux32.tgz
 $ tar zxvf arduino-1.0.5-linux32.tgz
 $ cd arduino-1.0.5
 $ rm -rf hardware/tools
