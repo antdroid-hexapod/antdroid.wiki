@@ -116,7 +116,7 @@ All the parts have been exported to ***stl format***, so you can easily print th
     <td class="tg-031e">G</td>
   </tr>
   <tr>
-    <td class="tg-031e">Bearing 4x8x4</td>
+    <td class="tg-031e">Bearing 4x10x4</td>
     <td class="tg-031e">Femur</td>
     <td class="tg-031e">12</td>
     <td class="tg-031e">H</td>
