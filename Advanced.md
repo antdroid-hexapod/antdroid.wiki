@@ -30,11 +30,11 @@
 # Advanced
 
 ## Installing Antdroid package in other machine
-You can install Antdroid ROS package in your computer for develop new applications o simply to controlate your robot.
+You can install the Antdroid ROS package on your computer in order to develop new applications or simply to control your robot.
 
 ### Installation
 
-####Install ROS in your system:
+#### Install ROS on your system:
 For Ubuntu: http://wiki.ros.org/indigo/Installation/Ubuntu
 Additional packages:
 ```bash
@@ -103,7 +103,7 @@ export ROS_IP=`hostname -I`
 rosrun antdroid_teleop antdroid_teleop_key 
 ```
 
-You have to change the 192.168.x.xxx IP for the static IP you asigned to your Raspberry Pi.
+You have to change the 192.168.x.xxx IP to the static IP you assigned to your Raspberry Pi.
 
 ```bash
 `hostname -I` for Debian and derivated.
@@ -122,7 +122,7 @@ And execute the script
 $ ./keyboard_remote_control.sh
 ```
 
-Now you should see a window with the keys you can press to controll your hexapod. Enjoy!
+Now you should see a window with the keys you can press to control your hexapod. Enjoy!
 
 ###PS3 script
 
@@ -151,7 +151,7 @@ export ROS_IP=`hostname -I`
 roslaunch antdroid_teleop ps3_teleop.launch 
 ```
 
-You have to change the 192.168.x.xxx IP for the static IP you asigned to your Raspberry Pi.
+You have to change the 192.168.x.xxx IP to the static IP you assigned to your Raspberry Pi.
 
 ```bash
 `hostname -I` for Debian and derivated.
@@ -172,7 +172,7 @@ And execute the script
 $ ./ps3_remote_control.sh
 ```
 
-Connect you ps3 controller to your PC and have fun!
+Connect your ps3 controller to your PC and have fun!
 
 
 ###Camera script
