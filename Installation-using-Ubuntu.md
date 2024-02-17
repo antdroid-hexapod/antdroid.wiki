@@ -23,25 +23,24 @@
 
 
 # Installation using Ubuntu
-We recommend Ubuntu 14.04.
+I try use Ubuntu 20.04.05.
 ## Adding ROS repositories
-To add ROS repositories to your Ubuntu distribution you must follow one of this guides: (until `sudo apt-get update`)
-* [UbuntuARM](http://wiki.ros.org/indigo/Installation/UbuntuARM)(Raspberry Pi 2 and 3)
+To add ROS repositories to your Ubuntu distribution you must follow this guide: (until `sudo apt-get update`)
 * [Ubuntu](http://wiki.ros.org/indigo/Installation/Ubuntu)
 
 ## Installing ROS packages
 Once you have added ROS repositories you will need to install this basics ROS packages which are ROS dependencies for Antdroid: 
 
 ```bash
-$ sudo apt-get install ros-indigo-ros-comm ros-indigo-diagnostics ros-indigo-joystick-drivers ros-indigo-rosserial ros-indigo-rosserial-server ros-indigo-rosserial-arduino ros-indigo-robot-upstart ros-indigo-bond-core ros-indigo-dynamic-reconfigure ros-indigo-nodelet-core ros-indigo-class-loader ros-indigo-image-common ros-indigo-vision-opencv ros-indigo-image-transport-plugins 
+$ sudo apt-get install ros-noetic-ros-comm ros-noetic-diagnostics ros-noetic-joystick-drivers ros-noetic-rosserial ros-noetic-rosserial-server ros-noetic-rosserial-arduino ros-noetic-robot-upstart ros-noetic-bond-core ros-noetic-dynamic-reconfigure ros-noetic-nodelet-core ros-noetic-class-loader ros-noetic-image-common ros-noetic-vision-opencv ros-noetic-image-transport-plugins
 ```
 ## Environment setup
 This allow you to access ROS commands:
 ```bash
-$ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+$ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 ```
 ### References
-* http://wiki.ros.org/indigo/Installation/UbuntuARM#indigo.2BAC8-Installation.2BAC8-DebEnvironment.Environment_setup
+* http://wiki.ros.org/noetic/Installation/UbuntuARM#indigo.2BAC8-Installation.2BAC8-DebEnvironment.Environment_setup
 
 ## Additional dependencies
 ```bash
